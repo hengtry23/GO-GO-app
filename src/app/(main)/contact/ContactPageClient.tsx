@@ -18,14 +18,14 @@ export default function ContactPageClient() {
   };
 
   return (
-    <div className="w-full max-w-6xl mx-auto px-6 md:px-10 xl:px-16 pt-32 pb-24 flex flex-col justify-start items-start gap-16">
+    <div className="w-full max-w-7xl mx-auto px-6  pt-32 pb-24 flex flex-col justify-start items-start gap-16">
       <div className="self-stretch flex flex-col justify-start items-start gap-4">
         <h1 className="self-stretch text-stone-900 dark:text-zinc-100 text-5xl font-bold leading-14">
           Contact Us
         </h1>
         <p className="max-w-2xl text-neutral-700 dark:text-zinc-400 text-lg font-normal leading-7">
-          Have a question about a destination, a travel package, or GOGO
-          itself? We&apos;d love to hear from you.
+          Have a question about a destination, a travel package, or GOGO itself?
+          We&apos;d love to hear from you.
         </p>
       </div>
 
@@ -78,9 +78,15 @@ export default function ContactPageClient() {
               </button>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="flex flex-col justify-start items-start gap-4">
+            <form
+              onSubmit={handleSubmit}
+              className="flex flex-col justify-start items-start gap-4"
+            >
               <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                <label htmlFor="contact-name" className="text-stone-900 dark:text-zinc-100 text-sm font-medium leading-5">
+                <label
+                  htmlFor="contact-name"
+                  className="text-stone-900 dark:text-zinc-100 text-sm font-medium leading-5"
+                >
                   Name
                 </label>
                 <input
@@ -93,7 +99,10 @@ export default function ContactPageClient() {
                 />
               </div>
               <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                <label htmlFor="contact-email" className="text-stone-900 dark:text-zinc-100 text-sm font-medium leading-5">
+                <label
+                  htmlFor="contact-email"
+                  className="text-stone-900 dark:text-zinc-100 text-sm font-medium leading-5"
+                >
                   Email
                 </label>
                 <input
@@ -106,7 +115,10 @@ export default function ContactPageClient() {
                 />
               </div>
               <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
-                <label htmlFor="contact-message" className="text-stone-900 dark:text-zinc-100 text-sm font-medium leading-5">
+                <label
+                  htmlFor="contact-message"
+                  className="text-stone-900 dark:text-zinc-100 text-sm font-medium leading-5"
+                >
                   Message
                 </label>
                 <textarea

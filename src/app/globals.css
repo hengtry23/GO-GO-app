@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+/* `dark:` utilities follow the `.dark` class applied to <html> by the
+   theme-init script / useTheme hook (see src/lib/theme.ts), rather than
+   Tailwind's default `prefers-color-scheme` media query. This is what
+   makes the manual light/dark toggle on the profile page actually
+   override the OS preference for every `dark:` class in the app. */
+@custom-variant dark (&:is(.dark *));
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -12,11 +19,9 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #09090b;
-    --foreground: #f4f4f5;
-  }
+.dark {
+  --background: #09090b;
+  --foreground: #f4f4f5;
 }
 
 body {

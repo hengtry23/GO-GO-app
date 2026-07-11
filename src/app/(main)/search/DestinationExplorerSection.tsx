@@ -1,5 +1,12 @@
-'use client';
-import { Building2Icon, CastleIcon, ChevronRight, Parasol, Search, TreePine } from 'lucide-react';
+"use client";
+import {
+  Building2Icon,
+  CastleIcon,
+  ChevronRight,
+  Parasol,
+  Search,
+  TreePine,
+} from "lucide-react";
 
 import { SubmitEvent, useId, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
@@ -9,10 +16,26 @@ import SaveTripButton from "../../../components/SaveTripButton";
 
 const categoryChips = [
   { id: "all", label: "All Destinations", icon: null },
-  { id: "beach", label: "Beach", icon: <Parasol className="text-gray-600 size-4" /> },
-  { id: "culture", label: "Culture", icon: <CastleIcon className="text-gray-600 size-4" /> },
-  { id: "nature", label: "Nature", icon: <TreePine className="text-gray-600 size-4" /> },
-  { id: "city", label: "City", icon: <Building2Icon className="text-gray-600 size-4" /> },
+  {
+    id: "beach",
+    label: "Beach",
+    icon: <Parasol className="text-gray-600 size-4" />,
+  },
+  {
+    id: "culture",
+    label: "Culture",
+    icon: <CastleIcon className="text-gray-600 size-4" />,
+  },
+  {
+    id: "nature",
+    label: "Nature",
+    icon: <TreePine className="text-gray-600 size-4" />,
+  },
+  {
+    id: "city",
+    label: "City",
+    icon: <Building2Icon className="text-gray-600 size-4" />,
+  },
 ];
 
 const destinationCards = [
@@ -39,7 +62,7 @@ const destinationCards = [
         elephant sanctuaries in Cambodia&#39;s wild east.
       </>
     ),
-    descriptionClassName:      
+    descriptionClassName:
       "mt-[-1.00px] font-normal text-[#f1eee4] text-base tracking-[0] leading-6 relative w-fit",
     showHiddenAction: true,
   },
@@ -125,13 +148,11 @@ const destinationCards = [
   },
 ];
 
-
 export const DestinationExplorerSection = () => {
   const searchInputId = useId();
   const router = useRouter();
   const searchParams = useSearchParams();
   const destinationQuery = searchParams.get("destination") ?? "";
-  const whenQuery = searchParams.get("when") ?? "";
 
   const [searchValue, setSearchValue] = useState(destinationQuery);
   const [activeCategory, setActiveCategory] = useState("all");
@@ -156,13 +177,16 @@ export const DestinationExplorerSection = () => {
     } else {
       params.delete("destination");
     }
-    router.replace(`/search${params.toString() ? `?${params.toString()}` : ""}`, {
-      scroll: false,
-    });
+    router.replace(
+      `/search${params.toString() ? `?${params.toString()}` : ""}`,
+      {
+        scroll: false,
+      },
+    );
   };
 
   return (
-    <section className="flex flex-col max-w-screen-xl items-start gap-16 pt-32 pb-20 px-6 md:px-10 xl:px-16 mx-auto relative w-full flex-[0_0_auto]">
+    <section className="flex flex-col max-w-7xl items-start gap-16 pt-32 pb-20 px-6  mx-auto relative w-full flex-[0_0_auto]">
       <div className="flex flex-col items-center gap-6 relative self-stretch w-full flex-[0_0_auto]">
         <div className="items-center flex flex-col relative self-stretch w-full flex-[0_0_auto]">
           <h2 className="flex items-center justify-center mt-[-1.00px] font-bold text-[#1c1c16] dark:text-zinc-100 text-5xl text-center tracking-[-0.96px] leading-[56px] whitespace-nowrap relative w-fit">
@@ -170,17 +194,11 @@ export const DestinationExplorerSection = () => {
               ? `Results for "${destinationQuery}"`
               : "Explore the Kingdom of Wonder"}
           </h2>
-          {whenQuery ? (
-            <p className="mt-2 text-[#3e4944] dark:text-zinc-400 text-base">
-              Travel dates: {whenQuery}
-            </p>
-          ) : null}
         </div>
         <form
           className="flex w-full max-w-2xl items-center gap-2 p-2 relative flex-[0_0_auto] bg-[#ffffffb2] dark:bg-zinc-900/70 rounded-full border border-solid border-[#ffffff4c] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)]"
           onSubmit={handleSubmit}
-          role="search" 
-
+          role="search"
         >
           <div
             aria-hidden="true"
@@ -188,8 +206,8 @@ export const DestinationExplorerSection = () => {
           />
           <div className="inline-flex items-center pl-6 pr-0 py-0 relative flex-[0_0_auto]">
             <div className="inline-flex flex-col items-center relative flex-[0_0_auto]">
-              <Search className='text-gray-600 size-4'/>
-             
+              <Search className="text-gray-600 size-4" />
+
               {/* <img className="relative w-[18px] h-[18px]" alt="" src={icon} /> */}
             </div>
           </div>
@@ -245,7 +263,9 @@ export const DestinationExplorerSection = () => {
                 )}
                 <span
                   className={`relative flex items-center justify-center w-fit mt-[-1.00px] font-medium text-sm text-center tracking-[0.14px] leading-5 whitespace-nowrap ${
-                    isActive ? "text-white" : "text-[#3e4944] dark:text-zinc-400"
+                    isActive
+                      ? "text-white"
+                      : "text-[#3e4944] dark:text-zinc-400"
                   }`}
                 >
                   {chip.label}
@@ -262,42 +282,44 @@ export const DestinationExplorerSection = () => {
             : "No destinations match this category yet."}
         </p>
       ) : (
-      <div className="grid grid-cols-12 grid-rows-[400px_350px] h-fit gap-6 self-stretch w-full">
-        {filteredDestinationCards.map((card) => (
-          <Link
-            key={card.id}
-            href={`/destinations/${card.destinationId}`}
-            className={`group ${card.className}`}
-          >
-            <div
-              className={`${card.imageClassName} transition-transform duration-300 group-hover:scale-105`}
-            />
-            <div className={card.overlayClassName} />
-            <SaveTripButton
-              destinationId={card.destinationId}
-              destinationTitle={card.title}
-              className="size-9 right-4 top-4 absolute bg-white/30 rounded-full backdrop-blur-[6px] flex justify-center items-center hover:bg-white/50 transition-colors [&_svg]:size-4 [&_svg]:text-white"
-            />
-            <div className="inline-flex flex-col items-start gap-2 p-8 absolute left-0 bottom-0">
+        <div className="grid grid-cols-12 grid-rows-[400px_350px] h-fit gap-6 self-stretch w-full">
+          {filteredDestinationCards.map((card) => (
+            <Link
+              key={card.id}
+              href={`/destinations/${card.destinationId}`}
+              className={`group ${card.className}`}
+            >
               <div
-                className={`inline-flex items-start px-3 py-1 relative flex-[0_0_auto] rounded-full ${card.badgeBgClassName}`}
-              >
+                className={`${card.imageClassName} transition-transform duration-300 group-hover:scale-105`}
+              />
+              <div className={card.overlayClassName} />
+              <SaveTripButton
+                destinationId={card.destinationId}
+                destinationTitle={card.title}
+                className="size-9 right-4 top-4 absolute bg-white/30 rounded-full backdrop-blur-[6px] flex justify-center items-center hover:bg-white/50 transition-colors [&_svg]:size-4 [&_svg]:text-white"
+              />
+              <div className="inline-flex flex-col items-start gap-2 p-8 absolute left-0 bottom-0">
                 <div
-                  className={`flex items-center mt-[-1.00px] font-semibold text-xs tracking-[0.60px] leading-4 whitespace-nowrap relative w-fit ${card.badgeTextClassName}`}
+                  className={`inline-flex items-start px-3 py-1 relative flex-[0_0_auto] rounded-full ${card.badgeBgClassName}`}
                 >
-                  {card.badge}
+                  <div
+                    className={`flex items-center mt-[-1.00px] font-semibold text-xs tracking-[0.60px] leading-4 whitespace-nowrap relative w-fit ${card.badgeTextClassName}`}
+                  >
+                    {card.badge}
+                  </div>
+                </div>
+                <div className="flex flex-col items-start pt-2 pb-0 px-0 relative self-stretch w-full flex-[0_0_auto]">
+                  <h3 className={card.titleClassName}>{card.title}</h3>
+                </div>
+                <div className="flex flex-col max-w-md items-start relative w-full flex-[0_0_auto] opacity-90">
+                  <p className={card.descriptionClassName}>
+                    {card.description}
+                  </p>
                 </div>
               </div>
-              <div className="flex flex-col items-start pt-2 pb-0 px-0 relative self-stretch w-full flex-[0_0_auto]">
-                <h3 className={card.titleClassName}>{card.title}</h3>
-              </div>
-              <div className="flex flex-col max-w-md items-start relative w-full flex-[0_0_auto] opacity-90">
-                <p className={card.descriptionClassName}>{card.description}</p>
-              </div>
-            </div>
-          </Link>
-        ))}
-      </div>
+            </Link>
+          ))}
+        </div>
       )}
       <div className="flex flex-col items-start gap-10 pt-8 pb-0 px-0 relative self-stretch w-full flex-[0_0_auto]">
         <div className="flex items-end justify-between relative self-stretch w-full flex-[0_0_auto]">

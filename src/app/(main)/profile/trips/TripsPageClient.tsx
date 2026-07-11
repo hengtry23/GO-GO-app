@@ -56,7 +56,7 @@ export default function TripsPageClient() {
             <Link
               key={destination.id}
               href={`/destinations/${destination.id}`}
-              className="group self-stretch flex items-stretch gap-4 p-4 bg-white dark:bg-zinc-900 rounded-3xl shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] outline -outline-offset-1 outline-stone-200 hover:shadow-md transition-shadow"
+              className="group self-stretch flex items-stretch gap-4 p-4 bg-white dark:bg-zinc-900 rounded-3xl shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] outline -outline-offset-1 outline-stone-200 dark:outline-zinc-800 hover:shadow-md transition-shadow"
             >
               <div className="flex flex-col justify-center items-center w-10 shrink-0">
                 <span className="size-8 rounded-full bg-emerald-900 text-white text-sm font-semibold flex items-center justify-center">

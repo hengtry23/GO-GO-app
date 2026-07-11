@@ -12,7 +12,12 @@ import {
 import { itineraries } from "../../../lib/itineraries";
 import { packages } from "../../../lib/packages";
 
-const featuredIds = ["bou-sra-waterfall", "kampot-river", "kep-beach", "bamboo-train"];
+const featuredIds = [
+  "bou-sra-waterfall",
+  "kampot-river",
+  "kep-beach",
+  "bamboo-train",
+];
 
 export default function RecommendationsPageClient() {
   const [searchValue, setSearchValue] = useState("");
@@ -40,7 +45,7 @@ export default function RecommendationsPageClient() {
   };
 
   return (
-    <div className="w-full max-w-6xl mx-auto px-6 md:px-10 xl:px-16 pt-32 pb-20 flex flex-col justify-start items-start gap-16">
+    <div className="w-full max-w-7xl mx-auto px-6  pt-32 pb-20 flex flex-col justify-start items-start gap-16">
       <div className="self-stretch flex flex-col justify-start items-center gap-6">
         <h1 className="text-center text-stone-900 dark:text-zinc-100 text-5xl font-bold leading-14">
           Explore the Kingdom of Wonder
@@ -87,13 +92,14 @@ export default function RecommendationsPageClient() {
         </div>
       </div>
 
-      {featuredDestinations.length === 0 && (submittedQuery || activeCategory !== "all") && (
-        <p className="self-stretch text-neutral-700 dark:text-zinc-400 text-base font-normal">
-          {submittedQuery
-            ? `No destinations match "${submittedQuery}".`
-            : "No destinations match this category yet."}
-        </p>
-      )}
+      {featuredDestinations.length === 0 &&
+        (submittedQuery || activeCategory !== "all") && (
+          <p className="self-stretch text-neutral-700 dark:text-zinc-400 text-base font-normal">
+            {submittedQuery
+              ? `No destinations match "${submittedQuery}".`
+              : "No destinations match this category yet."}
+          </p>
+        )}
       {featuredDestinations.length > 0 && submittedQuery && (
         <p className="self-stretch text-neutral-700 dark:text-zinc-400 text-base font-normal">
           Showing results for &quot;{submittedQuery}&quot;

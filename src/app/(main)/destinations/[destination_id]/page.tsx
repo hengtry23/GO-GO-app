@@ -59,8 +59,8 @@ export default async function DestinationDetailPage({
           destinationTitle={destination.title}
           className="size-10 right-6 top-6 xl:right-16 xl:top-6 absolute bg-white/30 rounded-full backdrop-blur-[6px] flex justify-center items-center hover:bg-white/50 transition-colors [&_svg]:size-5 [&_svg]:text-white"
         />
-        <div className="absolute inset-0 px-6 md:px-10 xl:px-16 pb-16 bg-linear-to-b from-black/0 to-black/60 flex flex-col justify-end items-start">
-          <div className="w-full max-w-6xl mx-auto flex flex-col justify-start items-start gap-2">
+        <div className="absolute inset-0 px-6  pb-16 bg-linear-to-b from-black/0 to-black/60 flex flex-col justify-end items-start">
+          <div className="w-full max-w-7xl mx-auto flex flex-col justify-start items-start gap-2">
             <div className="px-4 py-1 bg-orange-400 rounded-full inline-flex justify-start items-start">
               <div className="text-amber-900 text-base font-normal leading-6">
                 {detail.heroTag}
@@ -76,7 +76,7 @@ export default async function DestinationDetailPage({
         </div>
       </div>
 
-      <div className="w-full max-w-6xl mx-auto px-6 md:px-10 xl:px-16 py-12 flex flex-col justify-start items-start lg:flex-row lg:gap-10">
+      <div className="w-full max-w-7xl mx-auto px-6  py-12 flex flex-col justify-start items-start lg:flex-row lg:gap-10">
         <div className="flex-1 flex flex-col justify-start items-start gap-16">
           <div className="self-stretch flex flex-col justify-start items-start gap-6">
             <h2 className="self-stretch text-emerald-900 dark:text-emerald-400 text-3xl font-semibold leading-10">

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function Search() {
   return (
-    <main className="relative flex flex-col items-start gap-20 bg-[linear-gradient(0deg,rgba(252,249,239,1)_0%,rgba(252,249,239,1)_100%),linear-gradient(0deg,rgba(255,255,255,1)_0%,rgba(255,255,255,1)_100%)]">
+    <div className="relative flex-1 flex flex-col items-start gap-20 bg-[linear-gradient(0deg,rgba(252,249,239,1)_0%,rgba(252,249,239,1)_100%),linear-gradient(0deg,rgba(255,255,255,1)_0%,rgba(255,255,255,1)_100%)]">
       <Suspense fallback={null}>
         <DestinationExplorerSection />
       </Suspense>
@@ -22,6 +22,6 @@ export default function Search() {
       >
         <MapIcon className="text-white" />
       </Link>
-    </main>
+    </div>
   );
 };

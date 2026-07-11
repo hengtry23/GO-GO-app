@@ -52,9 +52,9 @@ export default function ProfileLayout({
 
   return (
     <ProfileUserContext.Provider value={user}>
-      <div className="self-stretch flex flex-col lg:flex-row justify-center items-start">
-        <aside className="w-full lg:w-64 px-4 pt-24 pb-4 bg-orange-50 dark:bg-zinc-800 flex flex-col justify-start items-start gap-2 lg:min-h-screen">
-          <div className="self-stretch pb-6 flex flex-col justify-start items-start">
+      <div className="w-7xl mx-auto flex-1 flex flex-col md:flex-row justify-center items-start">
+        <aside className="w-full lg:w-64 px-4 mt-24 pb-4 bg-orange-50 dark:bg-zinc-800 flex flex-col justify-start items-start gap-2 rounded-2xl">
+          <div className="self-stretch py-6 flex flex-col justify-start items-start">
             <div className="self-stretch px-4 flex flex-col justify-start items-start gap-6">
               <div className="self-stretch flex justify-start items-center gap-3">
                 <div className="relative size-12 shrink-0 rounded-xl bg-emerald-900 flex items-center justify-center">
@@ -149,7 +149,7 @@ export default function ProfileLayout({
           </div>
         </aside>
 
-        <div className="flex-1 self-stretch w-full max-w-6xl px-6 md:px-10 xl:px-16 pt-12 lg:pt-32 pb-12 flex flex-col justify-start items-start gap-12">
+        <div className="flex-1 self-stretch w-full max-w-7xl px-6  pt-12 lg:pt-32 pb-12 flex flex-col justify-start items-start gap-12">
           {children}
         </div>
       </div>

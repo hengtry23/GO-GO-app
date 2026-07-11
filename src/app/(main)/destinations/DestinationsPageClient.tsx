@@ -35,7 +35,9 @@ function DestinationCard({ destination }: { destination: Destination }) {
           >
             <div
               className={`text-[10px] font-bold uppercase leading-4 tracking-wide ${
-                destination.badgeStyle === "light" ? "text-emerald-900" : "text-white"
+                destination.badgeStyle === "light"
+                  ? "text-emerald-900"
+                  : "text-white"
               }`}
             >
               {destination.badge}
@@ -123,20 +125,22 @@ export default function DestinationsPageClient() {
   const [searchValue, setSearchValue] = useState("");
 
   const visibleCategories: Category[] =
-    activeCategory === "all" ? ["city", "beach", "nature", "culture"] : [activeCategory];
+    activeCategory === "all"
+      ? ["city", "beach", "nature", "culture"]
+      : [activeCategory];
 
   const query = searchValue.trim().toLowerCase();
   const filteredDestinations = query
     ? destinations.filter((d) => d.title.toLowerCase().includes(query))
     : destinations;
 
-  const hasResults = visibleCategories.some(
-    (category) => filteredDestinations.some((d) => d.category === category),
+  const hasResults = visibleCategories.some((category) =>
+    filteredDestinations.some((d) => d.category === category),
   );
 
   return (
     <>
-      <div className="w-full max-w-6xl mx-auto px-6 md:px-10 xl:px-16 pt-32 pb-12 flex flex-col justify-start items-start gap-2">
+      <div className="w-full max-w-7xl mx-auto px-6  pt-32 pb-12 flex flex-col justify-start items-start gap-2">
         <h1 className="self-stretch text-stone-900 dark:text-zinc-100 text-5xl font-bold leading-14">
           Destinations
         </h1>
@@ -146,7 +150,7 @@ export default function DestinationsPageClient() {
         </p>
       </div>
 
-      <div className="w-full max-w-6xl mx-auto px-6 md:px-10 xl:px-16">
+      <div className="w-full max-w-7xl mx-auto px-6 ">
         <div className="relative w-full max-w-md">
           <SearchIcon className="absolute left-4 top-1/2 -translate-y-1/2 size-4 text-neutral-500 dark:text-zinc-500" />
           <input
@@ -160,7 +164,7 @@ export default function DestinationsPageClient() {
         </div>
       </div>
 
-      <div className="w-full max-w-6xl mx-auto px-6 md:px-10 xl:px-16 pt-6">
+      <div className="w-full max-w-7xl mx-auto px-6  pt-6">
         <div className="self-stretch border-b border-stone-300 dark:border-zinc-800 flex flex-wrap justify-start items-start gap-6 md:gap-10 overflow-x-auto">
           {categories.map((category) => (
             <button
@@ -179,13 +183,15 @@ export default function DestinationsPageClient() {
         </div>
       </div>
 
-      <div className="w-full max-w-6xl mx-auto px-6 md:px-10 xl:px-16 pt-12 pb-24 flex flex-col justify-start items-start gap-24">
+      <div className="w-full max-w-7xl mx-auto px-6  pt-12 pb-24 flex flex-col justify-start items-start gap-24">
         {hasResults ? (
           visibleCategories.map((category) => (
             <CategorySection
               key={category}
               category={category}
-              items={filteredDestinations.filter((d) => d.category === category)}
+              items={filteredDestinations.filter(
+                (d) => d.category === category,
+              )}
               onViewAll={setActiveCategory}
             />
           ))

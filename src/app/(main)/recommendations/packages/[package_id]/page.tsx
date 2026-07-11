@@ -52,8 +52,8 @@ export default async function PackageDetailPage({
           priority
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-linear-to-b from-black/0 to-black/60 px-6 md:px-10 xl:px-16 pb-16 flex flex-col justify-end items-start">
-          <div className="w-full max-w-6xl mx-auto flex flex-col justify-start items-start gap-2">
+        <div className="absolute inset-0 bg-linear-to-b from-black/0 to-black/60 px-6  pb-16 flex flex-col justify-end items-start">
+          <div className="w-full max-w-7xl mx-auto flex flex-col justify-start items-start gap-2">
             <div className="px-4 py-1 bg-orange-400 rounded-full">
               <div className="text-amber-900 text-base font-normal leading-6">
                 {pkg.province} Package
@@ -79,7 +79,7 @@ export default async function PackageDetailPage({
         </div>
       </div>
 
-      <div className="w-full max-w-6xl mx-auto px-6 md:px-10 xl:px-16 py-12 flex flex-col justify-start items-start gap-16">
+      <div className="w-full max-w-7xl mx-auto px-6  py-12 flex flex-col justify-start items-start gap-16">
         <div className="self-stretch flex flex-col justify-start items-start gap-6">
           <h2 className="text-emerald-900 dark:text-emerald-400 text-3xl font-semibold leading-10">
             Trip Highlights

@@ -11,10 +11,10 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <main>
+    <div className="flex-1 flex flex-col">
       <Hero />
       <FeaturedDestinations />
       <TrendingPlaces />
-    </main>
+    </div>
   );
 }

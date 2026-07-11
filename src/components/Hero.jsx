@@ -1,21 +1,73 @@
 "use client";
 
-import { useState } from "react";
+import { useId, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
-import { MapPin, Calendar, Search as SearchIcon } from "lucide-react";
+import { MapPin, Search as SearchIcon } from "lucide-react";
+import { destinations } from "../lib/destinations";
+
+const MAX_SUGGESTIONS = 6;
 
 export default function Hero() {
   const router = useRouter();
+  const listboxId = useId();
   const [destination, setDestination] = useState("");
-  const [when, setWhen] = useState("");
+  const [isOpen, setIsOpen] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(-1);
+
+  const suggestions = useMemo(() => {
+    const query = destination.trim().toLowerCase();
+    if (!query) return [];
+    return destinations
+      .filter(
+        (place) =>
+          place.title.toLowerCase().includes(query) ||
+          place.location.toLowerCase().includes(query),
+      )
+      .slice(0, MAX_SUGGESTIONS);
+  }, [destination]);
+
+  const showSuggestions = isOpen && suggestions.length > 0;
+
+  const goToSearch = (query) => {
+    const params = new URLSearchParams();
+    if (query) params.set("destination", query);
+    router.push(`/search${params.toString() ? `?${params.toString()}` : ""}`);
+  };
 
   const handleSearch = (e) => {
     e.preventDefault();
-    const params = new URLSearchParams();
-    if (destination) params.set("destination", destination);
-    if (when) params.set("when", when);
-    router.push(`/search${params.toString() ? `?${params.toString()}` : ""}`);
+    setIsOpen(false);
+    goToSearch(destination);
+  };
+
+  const selectSuggestion = (place) => {
+    setDestination(place.title);
+    setIsOpen(false);
+    setActiveIndex(-1);
+    goToSearch(place.title);
+  };
+
+  const handleKeyDown = (e) => {
+    if (!showSuggestions) return;
+
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      setActiveIndex((prev) => (prev + 1) % suggestions.length);
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      setActiveIndex((prev) =>
+        prev <= 0 ? suggestions.length - 1 : prev - 1,
+      );
+    } else if (e.key === "Enter") {
+      if (activeIndex >= 0 && suggestions[activeIndex]) {
+        e.preventDefault();
+        selectSuggestion(suggestions[activeIndex]);
+      }
+    } else if (e.key === "Escape") {
+      setIsOpen(false);
+      setActiveIndex(-1);
+    }
   };
 
   return (
@@ -44,28 +96,34 @@ export default function Hero() {
 
         <form
           onSubmit={handleSearch}
-          className="flex w-full max-w-3xl flex-col items-stretch gap-2 rounded-3xl bg-orange-50/70 p-3 shadow-2xl outline -outline-offset-1 outline-white/20 backdrop-blur-md sm:flex-row sm:items-center sm:rounded-full"
+          className="relative flex w-full max-w-2xl flex-col items-stretch gap-2 rounded-3xl bg-orange-50/70 p-3 shadow-2xl outline -outline-offset-1 outline-white/20 backdrop-blur-md sm:flex-row sm:items-center sm:rounded-full"
         >
           <div className="flex flex-1 items-center gap-3 px-4 py-2">
             <MapPin className="h-5 w-5 shrink-0 text-emerald-900" />
             <input
               type="text"
+              role="combobox"
+              aria-expanded={showSuggestions}
+              aria-controls={listboxId}
+              aria-autocomplete="list"
+              aria-activedescendant={
+                activeIndex >= 0 ? `${listboxId}-option-${activeIndex}` : undefined
+              }
               value={destination}
-              onChange={(e) => setDestination(e.target.value)}
+              onChange={(e) => {
+                setDestination(e.target.value);
+                setIsOpen(true);
+                setActiveIndex(-1);
+              }}
+              onFocus={() => setIsOpen(true)}
+              onBlur={() => {
+                // Delay so a click on a suggestion registers before the
+                // listbox unmounts.
+                setTimeout(() => setIsOpen(false), 150);
+              }}
+              onKeyDown={handleKeyDown}
               placeholder="Where to go?"
-              className="w-full bg-transparent text-base text-neutral-700 placeholder:text-neutral-700 focus:outline-none"
-            />
-          </div>
-
-          <div className="hidden h-8 w-px bg-stone-300/30 sm:block" />
-
-          <div className="flex flex-1 items-center gap-3 px-4 py-2">
-            <Calendar className="h-5 w-5 shrink-0 text-emerald-900" />
-            <input
-              type="text"
-              value={when}
-              onChange={(e) => setWhen(e.target.value)}
-              placeholder="When?"
+              autoComplete="off"
               className="w-full bg-transparent text-base text-neutral-700 placeholder:text-neutral-700 focus:outline-none"
             />
           </div>
@@ -77,6 +135,44 @@ export default function Hero() {
             <SearchIcon className="h-4 w-4" />
             <span className="text-base leading-6">Search</span>
           </button>
+
+          {showSuggestions && (
+            <ul
+              id={listboxId}
+              role="listbox"
+              aria-label="Destination suggestions"
+              className="absolute left-0 right-0 top-full z-10 mt-2 overflow-hidden rounded-2xl bg-white shadow-xl outline -outline-offset-1 outline-black/5"
+            >
+              {suggestions.map((place, index) => (
+                <li
+                  key={place.id}
+                  id={`${listboxId}-option-${index}`}
+                  role="option"
+                  aria-selected={index === activeIndex}
+                >
+                  <button
+                    type="button"
+                    onMouseDown={(e) => e.preventDefault()}
+                    onClick={() => selectSuggestion(place)}
+                    onMouseEnter={() => setActiveIndex(index)}
+                    className={`flex w-full items-center gap-3 px-5 py-3 text-left transition-colors ${
+                      index === activeIndex ? "bg-orange-50" : "bg-white"
+                    }`}
+                  >
+                    <MapPin className="h-4 w-4 shrink-0 text-emerald-900" />
+                    <span className="flex flex-col">
+                      <span className="text-sm font-medium text-neutral-800">
+                        {place.title}
+                      </span>
+                      <span className="text-xs text-neutral-500">
+                        {place.location}
+                      </span>
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
         </form>
       </div>
     </div>

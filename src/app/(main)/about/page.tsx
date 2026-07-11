@@ -5,7 +5,8 @@ import { Compass, Heart, Leaf, MapPin } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: "Learn about GOGO's mission to help travelers discover Cambodia beautifully.",
+  description:
+    "Learn about GOGO's mission to help travelers discover Cambodia beautifully.",
 };
 
 const values = [
@@ -31,14 +32,14 @@ const values = [
 
 export default function AboutPage() {
   return (
-    <div className="w-full max-w-6xl mx-auto px-6 md:px-10 xl:px-16 pt-32 pb-24 flex flex-col justify-start items-start gap-16">
+    <div className="w-full max-w-7xl mx-auto px-6  pt-32 pb-24 flex flex-col justify-start items-start gap-16">
       <div className="self-stretch flex flex-col justify-start items-start gap-4">
         <h1 className="self-stretch text-stone-900 dark:text-zinc-100 text-5xl font-bold leading-14">
           About GOGO
         </h1>
         <p className="max-w-2xl text-neutral-700 dark:text-zinc-400 text-lg font-normal leading-7">
-          GOGO helps travelers discover the Kingdom of Wonder beautifully —
-          from the temples of Angkor to the highlands of Mondulkiri and the
+          GOGO helps travelers discover the Kingdom of Wonder beautifully — from
+          the temples of Angkor to the highlands of Mondulkiri and the
           coastlines of Kampot.
         </p>
       </div>
@@ -59,8 +60,8 @@ export default function AboutPage() {
         </h2>
         <p className="self-stretch text-neutral-700 dark:text-zinc-400 text-lg font-normal leading-7">
           Cambodia is a country of ancient temples, misty highlands, and
-          unspoiled coastlines — but planning a trip that does it justice can
-          be overwhelming. GOGO was built to make that easier: curated
+          unspoiled coastlines — but planning a trip that does it justice can be
+          overwhelming. GOGO was built to make that easier: curated
           destinations, day-by-day travel packages, and recommendations that
           reflect the real character of each province, all in one place.
         </p>
