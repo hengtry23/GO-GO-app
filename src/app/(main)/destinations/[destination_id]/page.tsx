@@ -53,6 +53,7 @@ export default async function DestinationDetailPage({
           fill
           priority
           className="object-cover"
+          unoptimized
         />
         <SaveTripButton
           destinationId={destination.id}
@@ -96,7 +97,7 @@ export default async function DestinationDetailPage({
 
           <div className="self-stretch flex flex-col justify-start items-start gap-6">
             <h2 className="self-stretch text-emerald-900 dark:text-emerald-400 text-2xl font-semibold leading-8">
-              Visual Journey
+              Destination Gallery
             </h2>
             <div className="self-stretch grid grid-cols-2 gap-3">
               {detail.gallery.map((image, index) => (

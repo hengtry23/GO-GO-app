@@ -50,7 +50,7 @@ export const destinations: Destination[] = [
     locationTag: "City",
     title: "The Royal Palace",
     description: "Explore the shimmering golden spires and the…",
-    image: "/images.jpg",
+    image: "/royal-palace.webp",
     category: "city",
     badge: "TRENDING",
     badgeStyle: "light",
@@ -62,7 +62,7 @@ export const destinations: Destination[] = [
         "The Royal Palace has served as the residence of the King of Cambodia since it was built in the 1860s. The complex is a striking showcase of classical Khmer architecture, with soaring golden roofs and intricately decorated pavilions set among manicured gardens.",
         "Within its walls sits the Silver Pagoda, home to a collection of priceless Buddhist artifacts, including a life-sized gold Buddha encrusted with nearly 10,000 diamonds. Visitors can explore the Throne Hall, royal treasury, and the palace grounds, which remain an active site for royal ceremonies today.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: ["/palace1.jpeg", "/palace2.jpg", "/palace3.jpeg",],
       bestSeason:
         "The ideal time to visit is during the Dry Season (November to February), when cool mornings make it comfortable to explore the open-air courtyards. Arrive early to avoid the midday heat and tour groups.",
       topAttractions: [
@@ -98,7 +98,12 @@ export const destinations: Destination[] = [
         "Pub Street is the beating heart of Siem Reap's nightlife, a pedestrian strip packed with bars, live music venues, and open-air restaurants. By day it's a relaxed spot for a coffee or foot massage; by night it transforms into a neon-lit party street.",
         "Just steps away, the Old Market and surrounding night markets offer local handicrafts, silk scarves, and Khmer street food, from fried spiders to fresh fruit shakes, making the area a one-stop introduction to Siem Reap's modern culture.",
       ],
-      gallery: ["/pub_street.jpg", "/pub_street.jpg", "/pub_street.jpg", "/pub_street.jpg"],
+      gallery: [
+        "/street1.jpg",
+        "/street2.jpeg",
+        "/street3.jpeg",
+        
+      ],
       bestSeason:
         "Pub Street is lively year-round since most activity happens indoors or under cover. The Dry Season (November to February) offers the most pleasant evening temperatures for walking the strip.",
       topAttractions: [
@@ -123,7 +128,7 @@ export const destinations: Destination[] = [
     locationTag: "City",
     title: "Bamboo Train",
     description: "A unique and thrilling heritage rail experience through the…",
-    image: "/images.jpg",
+    image: "/bamboo-train.webp",
     category: "city",
     badgeStyle: "light",
     detail: {
@@ -134,7 +139,7 @@ export const destinations: Destination[] = [
         "The Bamboo Train, or norry, is a uniquely Cambodian invention: a bamboo platform powered by a small motor that runs along a single, warped rail line left over from the French colonial era. It carries passengers through rice paddies and rural villages at surprising speed.",
         "When two trains meet, the one with fewer passengers is disassembled and lifted off the track to let the other pass, a charming ritual that's become part of the experience itself. The route ends near a small brick factory where visitors can watch traditional kiln work.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: ["/train1.jpeg", "/train2.jpeg", "/train3.jpeg"],
       bestSeason:
         "Best visited during the Dry Season (November to February) for clear countryside views. Early morning rides avoid both the heat and the crowds.",
       topAttractions: [
@@ -159,7 +164,7 @@ export const destinations: Destination[] = [
     locationTag: "City",
     title: "Kampot River",
     description: "Relax by the peaceful riverside, famous for its…",
-    image: "/images.jpg",
+    image: "/kampot-river.jpeg",
     category: "city",
     badgeStyle: "light",
     detail: {
@@ -170,7 +175,7 @@ export const destinations: Destination[] = [
         "Kampot sits along a quiet river lined with faded French colonial shophouses, giving the whole town a relaxed, unhurried atmosphere. It's best known worldwide for Kampot pepper, grown on nearby plantations and prized by chefs internationally.",
         "Sunset boat cruises along the river are a Kampot ritual, offering views of limestone karsts and, on lucky evenings, bioluminescent plankton lighting up the water. The nearby Bokor Mountain adds a cool-climate day trip option.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: ["/river1.jpeg", "/river2.jpeg", "/river3.jpeg"],
       bestSeason:
         "The Dry Season (November to February) offers the clearest skies for river sunset cruises. Visit a pepper farm in the early morning to avoid the afternoon heat.",
       topAttractions: [
@@ -195,7 +200,7 @@ export const destinations: Destination[] = [
     locationTag: "Island",
     title: "Long Beach",
     description: "7 kilometers of untouched white sand and turquoise…",
-    image: "/images.jpg",
+    image: "/longbeach.jpeg",
     category: "beach",
     badge: "TOP RATED",
     badgeStyle: "emerald",
@@ -207,7 +212,7 @@ export const destinations: Destination[] = [
         "Long Beach (Sok San Beach) stretches for seven uninterrupted kilometers along the western coast of Koh Rong, one of the longest and least developed beaches in Southeast Asia. Powder-soft white sand meets clear, shallow turquoise water.",
         "Away from the party scene of Koh Rong's main pier town, Long Beach remains largely undeveloped, with only a handful of eco-bungalow resorts. At night, the shallows often glow with bioluminescent plankton, a highlight for many visitors.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: ["/long1.jpeg", "/long2.jpeg", "/long3.jpeg"],
       bestSeason:
         "The Dry Season (November to April) offers calm seas and sunny skies, ideal for swimming and boat transfers from the mainland.",
       topAttractions: [
@@ -232,7 +237,7 @@ export const destinations: Destination[] = [
     locationTag: "Island",
     title: "Saracen Bay",
     description: "A crescent of calm, shallow waters and boutique resorts…",
-    image: "/images.jpg",
+    image: "/saracen-bay.jpeg",
     category: "beach",
     badgeStyle: "light",
     detail: {
@@ -243,7 +248,7 @@ export const destinations: Destination[] = [
         "Saracen Bay on Koh Rong Samloem offers a quieter, more upscale alternative to Koh Rong's main beaches. The gently sloping, shallow water makes it ideal for swimming, while the shoreline is dotted with boutique eco-resorts and beachfront restaurants.",
         "With fewer boats and no late-night parties, Saracen Bay attracts travelers looking to unwind. Kayaking, paddleboarding, and short jungle treks to the island's other coves are popular half-day activities.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: ["/beach1.jpeg", "/beach2.jpg", "/beach3.jpeg"],
       bestSeason:
         "Visit during the Dry Season (November to April) for the calmest waters and best snorkeling visibility.",
       topAttractions: [
@@ -268,7 +273,7 @@ export const destinations: Destination[] = [
     locationTag: "Beach",
     title: "Kep Beach",
     description: "Known for its world-famous crab market and serene,…",
-    image: "/images.jpg",
+    image: "/kep-beach.jpeg",
     category: "beach",
     badgeStyle: "light",
     detail: {
@@ -279,7 +284,7 @@ export const destinations: Destination[] = [
         "Kep is a small, relaxed coastal town best known for its crab market, where vendors serve Kampot-pepper crab caught fresh from the bay just meters away. The town's pebbly beach and quiet promenade make it a favorite for a slower pace of travel.",
         "Scattered throughout Kep are the ruins of abandoned French and Khmer Rouge-era villas, slowly being reclaimed by jungle, offering an atmospheric contrast to the town's laid-back seafood culture.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: ["/kep1.jpeg", "/kep2.jpeg", "/kep3.jpeg",],
       bestSeason:
         "The Dry Season (November to February) is best for calm seas and comfortable seaside walks along the promenade.",
       topAttractions: [
@@ -304,7 +309,7 @@ export const destinations: Destination[] = [
     locationTag: "Beach",
     title: "Otres Beach",
     description: "A chilled-out stretch of sand with boutique bars, organic…",
-    image: "/images.jpg",
+    image: "/otres-beach.jpeg",
     category: "beach",
     badgeStyle: "light",
     detail: {
@@ -315,7 +320,7 @@ export const destinations: Destination[] = [
         "Otres Beach is the mellow, boho counterpart to Sihanoukville's busier strips, favored by long-term travelers and digital nomads. Wooden beach bars, hammocks, and organic cafes line the shore rather than high-rise development.",
         "The beach splits into two areas, Otres 1 and Otres 2, each with its own laid-back character, from live-music bars to quiet yoga retreats, all within walking distance of soft sand and calm water.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: ["/teas1.jpg", "/teas2.webp", "/teas3.webp", ],
       bestSeason:
         "The Dry Season (November to April) offers the best beach weather, though Otres stays pleasant most of the year.",
       topAttractions: [
@@ -460,7 +465,12 @@ export const destinations: Destination[] = [
         "Elephant Valley Project is a pioneering ethical sanctuary where former logging and tourism elephants are rehabilitated and allowed to roam free in a forested valley. Unlike riding camps, visitors observe the elephants from a respectful distance as they bathe, forage, and socialize naturally.",
         "The sanctuary also supports the local Bunong community through employment and forest conservation, making a visit here both a wildlife experience and a way to support sustainable tourism in the region.",
       ],
-      gallery: ["/elephant.jpg", "/elephant.jpg", "/elephant.jpg", "/elephant.jpg"],
+      gallery: [
+        "/elephant.jpg",
+        "/elephant.jpg",
+        "/elephant.jpg",
+        "/elephant.jpg",
+      ],
       bestSeason:
         "The Dry Season (November to February) offers the coolest, most comfortable trekking conditions to observe the elephants.",
       topAttractions: [
@@ -497,9 +507,14 @@ export const destinations: Destination[] = [
         "Siem Reap is the soul of Cambodia, a city that seamlessly blends the ancient majesty of the Khmer Empire with the bustling energy of a modern travel hub. At its heart lies the Angkor Archaeological Park, a sprawling complex of stone temples, intricate bas-reliefs, and hidden jungle shrines that transport visitors back to the 12th century.",
         "Beyond the temples, Siem Reap offers a rich tapestry of experiences. From the floating villages of Tonle Sap Lake to the artisanal workshops of Les Artisans d'Angkor, the city is a testament to the resilience and creativity of the Cambodian people. At night, the town transforms with the neon glow of Pub Street and the refined flavors of high-end Khmer gastronomy.",
       ],
-      gallery: ["/angkorwat.jpg", "/bayon.jpg", "/tonle-sap.jpg", "/pub_street.jpg"],
+      gallery: [
+        "/angkorwat.jpg",
+        "/bayon.jpg",
+        "/tonle-sap.jpg",
+        "/pub_street.jpg",
+      ],
       bestSeason:
-        "The ideal time to visit is during the Dry Season (November to February). The weather is cool and pleasant, perfect for long days exploring temples. For fewer crowds, consider the \"Green Season\" (May to October) when the landscapes are lush and vibrant.",
+        'The ideal time to visit is during the Dry Season (November to February). The weather is cool and pleasant, perfect for long days exploring temples. For fewer crowds, consider the "Green Season" (May to October) when the landscapes are lush and vibrant.',
       topAttractions: [
         "Angkor Wat Main Temple",
         "Bayon (The Temple of Faces)",
@@ -522,7 +537,7 @@ export const destinations: Destination[] = [
     locationTag: "History",
     title: "Wat Ek Phnom",
     description: "An atmospheric 11th-century Angkorian temple featuring…",
-    image: "/images.jpg",
+    image: "/wat-ek-phnom.jpeg",
     category: "culture",
     badgeStyle: "light",
     detail: {
@@ -558,7 +573,7 @@ export const destinations: Destination[] = [
     locationTag: "Culture",
     title: "Phnom Chisor",
     description: "A magnificent Angkorian hilltop temple offering…",
-    image: "/images.jpg",
+    image: "/phnom-chisor.jpeg",
     category: "culture",
     badgeStyle: "light",
     detail: {
@@ -594,7 +609,7 @@ export const destinations: Destination[] = [
     locationTag: "History",
     title: "National Museum",
     description: "The home of Cambodia's cultural treasures, housed in",
-    image: "/images.jpg",
+    image: "/national-museum.jpg",
     category: "culture",
     badgeStyle: "light",
     detail: {
