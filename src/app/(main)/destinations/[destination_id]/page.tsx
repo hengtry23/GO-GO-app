@@ -202,6 +202,7 @@ export default async function DestinationDetailPage({
               <div className="w-[calc(100%-2rem)] p-4 left-4 bottom-4 absolute bg-white/90 rounded-xl backdrop-blur-xs flex justify-between items-center">
                 <div className="flex flex-col justify-start items-start">
                   <div className="text-stone-900 dark:text-zinc-100 text-base font-bold leading-6">
+                    
                     {destination.location.charAt(0) +
                       destination.location.slice(1).toLowerCase()}
                   </div>
@@ -211,6 +212,14 @@ export default async function DestinationDetailPage({
                 </div>
                 <MapPin className="size-4 text-emerald-900" />
               </div>
+              { destination.map && (
+                <iframe
+                  src={destination.map}
+                  className="absolute inset-0 w-full h-full border-0"
+                  allowFullScreen
+                  loading="lazy"
+                ></iframe>
+              )}
             </div>
           </div>
         </aside>
