@@ -11,6 +11,7 @@ export type Destination = {
   locationTag: string;
   title: string;
   description: string;
+  map?: string,
   image: string;
   category: Category;
   badge?: string;
@@ -340,6 +341,7 @@ export const destinations: Destination[] = [
     locationTag: "Adventure",
     title: "Bou Sra Waterfall",
     description: "Cambodia's most famous double-drop waterfall,…",
+map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2d107.41635669837397!3d12.566825218128264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31725dbd6bdc8991%3A0x568a7d3584200743!2sBousra%20Waterfall!5e0!3m2!1sen!2skh!4v1783826413880!5m2!1sen!2skh",
     image: "/Bousra.jpg",
     category: "nature",
     badge: "SEASONAL",
@@ -352,7 +354,7 @@ export const destinations: Destination[] = [
         "Bou Sra Waterfall is Cambodia's tallest and most spectacular waterfall, falling in two dramatic tiers through dense highland jungle. The thunderous lower tier is easily accessible, while a short jungle trail leads to the equally impressive upper tier.",
         "The surrounding Bou Sra area is home to the indigenous Bunong people, and visitors can combine a waterfall visit with a traditional ox-cart ride or a stop at a nearby coffee plantation.",
       ],
-      gallery: ["/Bousra.jpg", "/Bousra.jpg", "/Bousra.jpg", "/Bousra.jpg"],
+      gallery: ["/Bousra.jpg", "/Bousra.jpg", "/Bousra.jpg",],
       bestSeason:
         "Visit during or just after the Wet Season (June to October) when water flow is at its most powerful. The Dry Season offers easier trails but a much thinner cascade.",
       topAttractions: [
@@ -377,6 +379,7 @@ export const destinations: Destination[] = [
     locationTag: "Nature",
     title: "Cardamom Mts",
     description: "One of Southeast Asia's last great wildernesses, perfect…",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125068.69922771573!2d102.94935586583262!3d11.595030153292727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310670106f53dec9%3A0x90de152aa14531b1!2sKhemarak%20Phoumin!5e0!3m2!1sen!2skh!4v1783826826382!5m2!1sen!2skh",
     image: "/forest.jpg",
     category: "nature",
     badgeStyle: "light",
@@ -413,6 +416,7 @@ export const destinations: Destination[] = [
     locationTag: "Nature",
     title: "Bokor National Park",
     description: "Cool mountain air, panoramic coastal views, and mysterious",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125486.38633367103!2d103.88239334335937!3d10.622139599999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31085b030562e995%3A0xc6bfec8ef7ef76f8!2sBokor%20Hill%20Station!5e0!3m2!1sen!2skh!4v1783827044057!5m2!1sen!2skh",
     image: "/images.jpg",
     category: "nature",
     badgeStyle: "light",
@@ -449,6 +453,7 @@ export const destinations: Destination[] = [
     locationTag: "Adventure",
     title: "Elephant Valley",
     description: "An ethical sanctuary where you can observe rescued…",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3895.9699939585435!2d107.17562497360035!3d12.451719226066036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3172f0cfac1c8777%3A0x697a241e12a34b21!2sELIE%20%26%20The%20Elephant%20Valley%20Project!5e0!3m2!1sen!2skh!4v1783827199660!5m2!1sen!2skh",
     image: "/elephant.jpg",
     category: "nature",
     badgeStyle: "light",
@@ -485,6 +490,7 @@ export const destinations: Destination[] = [
     locationTag: "Heritage",
     title: "Angkor Wat",
     description: "The world's largest religious monument and a breathtaking",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977234!2d103.86441077361833!3d13.412474505062214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1783827297119!5m2!1sen!2skh",
     image: "/angkorwat.jpg",
     category: "culture",
     badge: "MUST VISIT",
@@ -522,6 +528,7 @@ export const destinations: Destination[] = [
     locationTag: "History",
     title: "Wat Ek Phnom",
     description: "An atmospheric 11th-century Angkorian temple featuring…",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3884.9948122969054!2d103.18542967361348!3d13.162726910662139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31054a8fab96cad1%3A0x7ebd23a06dfe5208!2sEk%20Phnom%20Pagoda!5e0!3m2!1sen!2skh!4v1783827462076!5m2!1sen!2skh" ,
     image: "/images.jpg",
     category: "culture",
     badgeStyle: "light",
@@ -558,6 +565,7 @@ export const destinations: Destination[] = [
     locationTag: "Culture",
     title: "Phnom Chisor",
     description: "A magnificent Angkorian hilltop temple offering…",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7828.112966447043!2d104.81843233562198!3d11.183453881119892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31096f982cc2a05f%3A0x832a4136ab4de7c!2sChisor%20Mountain%20Temple!5e0!3m2!1sen!2skh!4v1783827542995!5m2!1sen!2skh", 
     image: "/images.jpg",
     category: "culture",
     badgeStyle: "light",
