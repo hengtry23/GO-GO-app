@@ -1,0 +1,646 @@
+export type Category = "city" | "beach" | "nature" | "culture";
+
+export type BudgetLineItem = {
+  label: string;
+  amount: string;
+};
+
+export type Destination = {
+  id: string;
+  location: string;
+  locationTag: string;
+  title: string;
+  description: string;
+  image: string;
+  category: Category;
+  badge?: string;
+  badgeStyle: "light" | "emerald" | "amber";
+  detail: {
+    heroTag: string;
+    tagline: string;
+    about: string[];
+    gallery: string[];
+    bestSeason: string;
+    topAttractions: string[];
+    budgetPerDayUsd: number;
+    budgetPerDayKhr: string;
+    budgetBreakdown: BudgetLineItem[];
+  };
+};
+
+export const categories: { id: "all" | Category; label: string }[] = [
+  { id: "all", label: "All" },
+  { id: "city", label: "City" },
+  { id: "beach", label: "Beach & Island" },
+  { id: "nature", label: "Nature & Adventure" },
+  { id: "culture", label: "Culture & History" },
+];
+
+export const categoryLabels: Record<Category, string> = {
+  city: "City",
+  beach: "Beach & Island",
+  nature: "Nature & Adventure",
+  culture: "Culture & History",
+};
+
+export const destinations: Destination[] = [
+  {
+    id: "royal-palace",
+    location: "PHNOM PENH",
+    locationTag: "City",
+    title: "The Royal Palace",
+    description: "Explore the shimmering golden spires and the…",
+    image: "/royal-palace.webp",
+    category: "city",
+    badge: "TRENDING",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Royal Landmark",
+      tagline:
+        "The official residence of the King of Cambodia, a dazzling complex of golden spires and sacred halls.",
+      about: [
+        "The Royal Palace has served as the residence of the King of Cambodia since it was built in the 1860s. The complex is a striking showcase of classical Khmer architecture, with soaring golden roofs and intricately decorated pavilions set among manicured gardens.",
+        "Within its walls sits the Silver Pagoda, home to a collection of priceless Buddhist artifacts, including a life-sized gold Buddha encrusted with nearly 10,000 diamonds. Visitors can explore the Throne Hall, royal treasury, and the palace grounds, which remain an active site for royal ceremonies today.",
+      ],
+      gallery: ["/palace1.jpeg", "/palace2.jpg", "/palace3.jpeg",],
+      bestSeason:
+        "The ideal time to visit is during the Dry Season (November to February), when cool mornings make it comfortable to explore the open-air courtyards. Arrive early to avoid the midday heat and tour groups.",
+      topAttractions: [
+        "The Silver Pagoda",
+        "Throne Hall",
+        "Napoleon III Villa",
+        "Royal Treasury",
+      ],
+      budgetPerDayUsd: 60,
+      budgetPerDayKhr: "~ 245,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$30.00" },
+        { label: "Dining & Street Food", amount: "$15.00" },
+        { label: "Local Transport", amount: "$8.00" },
+        { label: "Activities", amount: "$7.00" },
+      ],
+    },
+  },
+  {
+    id: "pub-street",
+    location: "SIEM REAP",
+    locationTag: "City",
+    title: "Pub Street",
+    description: "The electric nightlife center of Siem Reap, famous for…",
+    image: "/pub_street.jpg",
+    category: "city",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Nightlife Hub",
+      tagline:
+        "The electric nightlife heart of Siem Reap, where neon lights, live music, and street food collide.",
+      about: [
+        "Pub Street is the beating heart of Siem Reap's nightlife, a pedestrian strip packed with bars, live music venues, and open-air restaurants. By day it's a relaxed spot for a coffee or foot massage; by night it transforms into a neon-lit party street.",
+        "Just steps away, the Old Market and surrounding night markets offer local handicrafts, silk scarves, and Khmer street food, from fried spiders to fresh fruit shakes, making the area a one-stop introduction to Siem Reap's modern culture.",
+      ],
+      gallery: [
+        "/street1.jpg",
+        "/street2.jpeg",
+        "/street3.jpeg",
+        
+      ],
+      bestSeason:
+        "Pub Street is lively year-round since most activity happens indoors or under cover. The Dry Season (November to February) offers the most pleasant evening temperatures for walking the strip.",
+      topAttractions: [
+        "Old Market (Psar Chas)",
+        "Angkor Night Market",
+        "Temple Club",
+        "Khmer BBQ street stalls",
+      ],
+      budgetPerDayUsd: 45,
+      budgetPerDayKhr: "~ 184,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$20.00" },
+        { label: "Dining & Drinks", amount: "$15.00" },
+        { label: "Local Transport", amount: "$5.00" },
+        { label: "Shopping", amount: "$5.00" },
+      ],
+    },
+  },
+  {
+    id: "bamboo-train",
+    location: "BATTAMBANG",
+    locationTag: "City",
+    title: "Bamboo Train",
+    description: "A unique and thrilling heritage rail experience through the…",
+    image: "/bamboo-train.webp",
+    category: "city",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Heritage Rail",
+      tagline:
+        "A one-of-a-kind bamboo-platform rail experience gliding through the Battambang countryside.",
+      about: [
+        "The Bamboo Train, or norry, is a uniquely Cambodian invention: a bamboo platform powered by a small motor that runs along a single, warped rail line left over from the French colonial era. It carries passengers through rice paddies and rural villages at surprising speed.",
+        "When two trains meet, the one with fewer passengers is disassembled and lifted off the track to let the other pass, a charming ritual that's become part of the experience itself. The route ends near a small brick factory where visitors can watch traditional kiln work.",
+      ],
+      gallery: ["/train1.jpeg", "/train2.jpeg", "/train3.jpeg"],
+      bestSeason:
+        "Best visited during the Dry Season (November to February) for clear countryside views. Early morning rides avoid both the heat and the crowds.",
+      topAttractions: [
+        "Norry bamboo rail ride",
+        "O Dambong brick kilns",
+        "Battambang riverside promenade",
+        "Phare Ponleu Selpak circus",
+      ],
+      budgetPerDayUsd: 35,
+      budgetPerDayKhr: "~ 143,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$15.00" },
+        { label: "Dining & Street Food", amount: "$10.00" },
+        { label: "Local Transport", amount: "$5.00" },
+        { label: "Activities", amount: "$5.00" },
+      ],
+    },
+  },
+  {
+    id: "kampot-river",
+    location: "KAMPOT",
+    locationTag: "City",
+    title: "Kampot River",
+    description: "Relax by the peaceful riverside, famous for its…",
+    image: "/kampot-river.jpeg",
+    category: "city",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Riverside Retreat",
+      tagline:
+        "A laid-back riverside town famous for its pepper plantations, colonial architecture, and sunset cruises.",
+      about: [
+        "Kampot sits along a quiet river lined with faded French colonial shophouses, giving the whole town a relaxed, unhurried atmosphere. It's best known worldwide for Kampot pepper, grown on nearby plantations and prized by chefs internationally.",
+        "Sunset boat cruises along the river are a Kampot ritual, offering views of limestone karsts and, on lucky evenings, bioluminescent plankton lighting up the water. The nearby Bokor Mountain adds a cool-climate day trip option.",
+      ],
+      gallery: ["/river1.jpeg", "/river2.jpeg", "/river3.jpeg"],
+      bestSeason:
+        "The Dry Season (November to February) offers the clearest skies for river sunset cruises. Visit a pepper farm in the early morning to avoid the afternoon heat.",
+      topAttractions: [
+        "Kampot Pepper Farms",
+        "Sunset river cruise",
+        "Old French Quarter",
+        "Bokor National Park day trip",
+      ],
+      budgetPerDayUsd: 30,
+      budgetPerDayKhr: "~ 123,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$12.00" },
+        { label: "Dining & Street Food", amount: "$10.00" },
+        { label: "Local Transport", amount: "$4.00" },
+        { label: "Activities", amount: "$4.00" },
+      ],
+    },
+  },
+  {
+    id: "long-beach",
+    location: "KOH RONG",
+    locationTag: "Island",
+    title: "Long Beach",
+    description: "7 kilometers of untouched white sand and turquoise…",
+    image: "/longbeach.jpeg",
+    category: "beach",
+    badge: "TOP RATED",
+    badgeStyle: "emerald",
+    detail: {
+      heroTag: "Island Paradise",
+      tagline:
+        "7 kilometers of untouched white sand and turquoise water on Cambodia's most beloved island.",
+      about: [
+        "Long Beach (Sok San Beach) stretches for seven uninterrupted kilometers along the western coast of Koh Rong, one of the longest and least developed beaches in Southeast Asia. Powder-soft white sand meets clear, shallow turquoise water.",
+        "Away from the party scene of Koh Rong's main pier town, Long Beach remains largely undeveloped, with only a handful of eco-bungalow resorts. At night, the shallows often glow with bioluminescent plankton, a highlight for many visitors.",
+      ],
+      gallery: ["/long1.jpeg", "/long2.jpeg", "/long3.jpeg"],
+      bestSeason:
+        "The Dry Season (November to April) offers calm seas and sunny skies, ideal for swimming and boat transfers from the mainland.",
+      topAttractions: [
+        "Sok San Beach sunset",
+        "Bioluminescent plankton swim",
+        "Snorkeling at nearby reefs",
+        "Island-hopping to Koh Rong Samloem",
+      ],
+      budgetPerDayUsd: 40,
+      budgetPerDayKhr: "~ 164,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$20.00" },
+        { label: "Dining & Street Food", amount: "$10.00" },
+        { label: "Boat Transport", amount: "$7.00" },
+        { label: "Activities", amount: "$3.00" },
+      ],
+    },
+  },
+  {
+    id: "saracen-bay",
+    location: "SANLOEM",
+    locationTag: "Island",
+    title: "Saracen Bay",
+    description: "A crescent of calm, shallow waters and boutique resorts…",
+    image: "/saracen-bay.jpeg",
+    category: "beach",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Quiet Bay",
+      tagline:
+        "A crescent-shaped bay of calm, shallow waters lined with boutique resorts on Koh Rong Samloem.",
+      about: [
+        "Saracen Bay on Koh Rong Samloem offers a quieter, more upscale alternative to Koh Rong's main beaches. The gently sloping, shallow water makes it ideal for swimming, while the shoreline is dotted with boutique eco-resorts and beachfront restaurants.",
+        "With fewer boats and no late-night parties, Saracen Bay attracts travelers looking to unwind. Kayaking, paddleboarding, and short jungle treks to the island's other coves are popular half-day activities.",
+      ],
+      gallery: ["/beach1.jpeg", "/beach2.jpg", "/beach3.jpeg"],
+      bestSeason:
+        "Visit during the Dry Season (November to April) for the calmest waters and best snorkeling visibility.",
+      topAttractions: [
+        "Saracen Bay sunset",
+        "Kayaking and paddleboarding",
+        "Jungle trek to Lazy Beach",
+        "Beachfront seafood dinners",
+      ],
+      budgetPerDayUsd: 45,
+      budgetPerDayKhr: "~ 184,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$25.00" },
+        { label: "Dining & Street Food", amount: "$10.00" },
+        { label: "Boat Transport", amount: "$7.00" },
+        { label: "Activities", amount: "$3.00" },
+      ],
+    },
+  },
+  {
+    id: "kep-beach",
+    location: "KEP",
+    locationTag: "Beach",
+    title: "Kep Beach",
+    description: "Known for its world-famous crab market and serene,…",
+    image: "/kep-beach.jpeg",
+    category: "beach",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Coastal Charm",
+      tagline:
+        "A serene seaside town known for its famous crab market and crumbling colonial villas.",
+      about: [
+        "Kep is a small, relaxed coastal town best known for its crab market, where vendors serve Kampot-pepper crab caught fresh from the bay just meters away. The town's pebbly beach and quiet promenade make it a favorite for a slower pace of travel.",
+        "Scattered throughout Kep are the ruins of abandoned French and Khmer Rouge-era villas, slowly being reclaimed by jungle, offering an atmospheric contrast to the town's laid-back seafood culture.",
+      ],
+      gallery: ["/kep1.jpeg", "/kep2.jpeg", "/kep3.jpeg",],
+      bestSeason:
+        "The Dry Season (November to February) is best for calm seas and comfortable seaside walks along the promenade.",
+      topAttractions: [
+        "Kep Crab Market",
+        "Abandoned villa ruins",
+        "Kep National Park trail",
+        "Rabbit Island day trip",
+      ],
+      budgetPerDayUsd: 35,
+      budgetPerDayKhr: "~ 143,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$15.00" },
+        { label: "Dining & Seafood", amount: "$12.00" },
+        { label: "Local Transport", amount: "$4.00" },
+        { label: "Activities", amount: "$4.00" },
+      ],
+    },
+  },
+  {
+    id: "otres-beach",
+    location: "SIHANOUKVILLE",
+    locationTag: "Beach",
+    title: "Otres Beach",
+    description: "A chilled-out stretch of sand with boutique bars, organic…",
+    image: "/otres-beach.jpeg",
+    category: "beach",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Boho Beach",
+      tagline:
+        "A chilled-out stretch of sand with boutique bars, organic cafes, and a laid-back boho atmosphere.",
+      about: [
+        "Otres Beach is the mellow, boho counterpart to Sihanoukville's busier strips, favored by long-term travelers and digital nomads. Wooden beach bars, hammocks, and organic cafes line the shore rather than high-rise development.",
+        "The beach splits into two areas, Otres 1 and Otres 2, each with its own laid-back character, from live-music bars to quiet yoga retreats, all within walking distance of soft sand and calm water.",
+      ],
+      gallery: ["/teas1.jpg", "/teas2.webp", "/teas3.webp", ],
+      bestSeason:
+        "The Dry Season (November to April) offers the best beach weather, though Otres stays pleasant most of the year.",
+      topAttractions: [
+        "Otres 1 beach bars",
+        "Otres 2 sunset yoga",
+        "Otres Market (weekends)",
+        "Boat trips to nearby islands",
+      ],
+      budgetPerDayUsd: 30,
+      budgetPerDayKhr: "~ 123,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$12.00" },
+        { label: "Dining & Street Food", amount: "$10.00" },
+        { label: "Local Transport", amount: "$4.00" },
+        { label: "Activities", amount: "$4.00" },
+      ],
+    },
+  },
+  {
+    id: "bou-sra-waterfall",
+    location: "MONDULKIRI",
+    locationTag: "Adventure",
+    title: "Bou Sra Waterfall",
+    description: "Cambodia's most famous double-drop waterfall,…",
+    image: "/Bousra.jpg",
+    category: "nature",
+    badge: "SEASONAL",
+    badgeStyle: "amber",
+    detail: {
+      heroTag: "Waterfall",
+      tagline:
+        "Cambodia's most famous double-drop waterfall, cascading through the misty highlands of Mondulkiri.",
+      about: [
+        "Bou Sra Waterfall is Cambodia's tallest and most spectacular waterfall, falling in two dramatic tiers through dense highland jungle. The thunderous lower tier is easily accessible, while a short jungle trail leads to the equally impressive upper tier.",
+        "The surrounding Bou Sra area is home to the indigenous Bunong people, and visitors can combine a waterfall visit with a traditional ox-cart ride or a stop at a nearby coffee plantation.",
+      ],
+      gallery: ["/Bousra.jpg", "/Bousra.jpg", "/Bousra.jpg", "/Bousra.jpg"],
+      bestSeason:
+        "Visit during or just after the Wet Season (June to October) when water flow is at its most powerful. The Dry Season offers easier trails but a much thinner cascade.",
+      topAttractions: [
+        "Bou Sra lower and upper tiers",
+        "Bunong village visit",
+        "Highland coffee plantations",
+        "Ox-cart jungle rides",
+      ],
+      budgetPerDayUsd: 40,
+      budgetPerDayKhr: "~ 164,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$18.00" },
+        { label: "Dining & Street Food", amount: "$10.00" },
+        { label: "Local Transport", amount: "$8.00" },
+        { label: "Activities", amount: "$4.00" },
+      ],
+    },
+  },
+  {
+    id: "cardamom-mts",
+    location: "KOH KONG",
+    locationTag: "Nature",
+    title: "Cardamom Mts",
+    description: "One of Southeast Asia's last great wildernesses, perfect…",
+    image: "/forest.jpg",
+    category: "nature",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Wilderness",
+      tagline:
+        "One of Southeast Asia's last great wildernesses, home to dense rainforest and rare wildlife.",
+      about: [
+        "The Cardamom Mountains form one of the largest remaining rainforest wildernesses in mainland Southeast Asia, sheltering species like the Asian elephant, clouded leopard, and pileated gibbon. Community-based ecotourism projects offer trekking and river tours deep into the range.",
+        "Multi-day treks pass through remote villages, cross rivers by traditional boat, and camp under thick jungle canopy, making the Cardamoms one of Cambodia's premier destinations for serious adventure travel.",
+      ],
+      gallery: ["/forest.jpg", "/forest.jpg", "/forest.jpg", "/forest.jpg"],
+      bestSeason:
+        "The Dry Season (November to April) offers safer river crossings and more accessible trekking trails.",
+      topAttractions: [
+        "Chi Phat ecotourism trails",
+        "Tatai River boat tours",
+        "Wildlife spotting treks",
+        "Areng Valley community stays",
+      ],
+      budgetPerDayUsd: 45,
+      budgetPerDayKhr: "~ 184,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$15.00" },
+        { label: "Guided Trekking", amount: "$20.00" },
+        { label: "Dining", amount: "$7.00" },
+        { label: "Local Transport", amount: "$3.00" },
+      ],
+    },
+  },
+  {
+    id: "bokor-national-park",
+    location: "KAMPOT",
+    locationTag: "Nature",
+    title: "Bokor National Park",
+    description: "Cool mountain air, panoramic coastal views, and mysterious",
+    image: "/images.jpg",
+    category: "nature",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Mountain Park",
+      tagline:
+        "Cool mountain air, panoramic coastal views, and the mysterious ruins of an abandoned hill station.",
+      about: [
+        "Bokor National Park sits atop a plateau overlooking the Gulf of Thailand, offering a noticeably cooler climate than the coast below. At its summit lies Bokor Hill Station, a French colonial resort abandoned in the 1970s, its crumbling casino and church now wrapped in fog and jungle.",
+        "The park is also home to waterfalls, hiking trails, and populations of native wildlife, making it a popular day trip from Kampot for both history and nature.",
+      ],
+      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      bestSeason:
+        "Visit during the Dry Season (November to February) for the clearest views; the summit is often shrouded in mist during the Wet Season.",
+      topAttractions: [
+        "Bokor Hill Station ruins",
+        "Wat Sampov Pram",
+        "Popokvil Waterfall",
+        "Old French Catholic Church",
+      ],
+      budgetPerDayUsd: 30,
+      budgetPerDayKhr: "~ 123,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$12.00" },
+        { label: "Dining & Street Food", amount: "$8.00" },
+        { label: "Local Transport", amount: "$7.00" },
+        { label: "Activities", amount: "$3.00" },
+      ],
+    },
+  },
+  {
+    id: "elephant-valley",
+    location: "MONDULKIRI",
+    locationTag: "Adventure",
+    title: "Elephant Valley",
+    description: "An ethical sanctuary where you can observe rescued…",
+    image: "/elephant.jpg",
+    category: "nature",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Ethical Sanctuary",
+      tagline:
+        "An ethical sanctuary where rescued elephants roam freely through Mondulkiri's forested valleys.",
+      about: [
+        "Elephant Valley Project is a pioneering ethical sanctuary where former logging and tourism elephants are rehabilitated and allowed to roam free in a forested valley. Unlike riding camps, visitors observe the elephants from a respectful distance as they bathe, forage, and socialize naturally.",
+        "The sanctuary also supports the local Bunong community through employment and forest conservation, making a visit here both a wildlife experience and a way to support sustainable tourism in the region.",
+      ],
+      gallery: [
+        "/elephant.jpg",
+        "/elephant.jpg",
+        "/elephant.jpg",
+        "/elephant.jpg",
+      ],
+      bestSeason:
+        "The Dry Season (November to February) offers the coolest, most comfortable trekking conditions to observe the elephants.",
+      topAttractions: [
+        "Elephant observation walk",
+        "Bunong village visit",
+        "Forest waterfall swim",
+        "Highland coffee tasting",
+      ],
+      budgetPerDayUsd: 55,
+      budgetPerDayKhr: "~ 225,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$20.00" },
+        { label: "Sanctuary Visit", amount: "$25.00" },
+        { label: "Dining", amount: "$7.00" },
+        { label: "Local Transport", amount: "$3.00" },
+      ],
+    },
+  },
+  {
+    id: "angkor-wat",
+    location: "SIEM REAP",
+    locationTag: "Heritage",
+    title: "Angkor Wat",
+    description: "The world's largest religious monument and a breathtaking",
+    image: "/angkorwat.jpg",
+    category: "culture",
+    badge: "MUST VISIT",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "UNESCO World Heritage",
+      tagline:
+        "The gateway to the ancient world, where mystical temple ruins meet vibrant modern Cambodian culture.",
+      about: [
+        "Siem Reap is the soul of Cambodia, a city that seamlessly blends the ancient majesty of the Khmer Empire with the bustling energy of a modern travel hub. At its heart lies the Angkor Archaeological Park, a sprawling complex of stone temples, intricate bas-reliefs, and hidden jungle shrines that transport visitors back to the 12th century.",
+        "Beyond the temples, Siem Reap offers a rich tapestry of experiences. From the floating villages of Tonle Sap Lake to the artisanal workshops of Les Artisans d'Angkor, the city is a testament to the resilience and creativity of the Cambodian people. At night, the town transforms with the neon glow of Pub Street and the refined flavors of high-end Khmer gastronomy.",
+      ],
+      gallery: [
+        "/angkorwat.jpg",
+        "/bayon.jpg",
+        "/tonle-sap.jpg",
+        "/pub_street.jpg",
+      ],
+      bestSeason:
+        'The ideal time to visit is during the Dry Season (November to February). The weather is cool and pleasant, perfect for long days exploring temples. For fewer crowds, consider the "Green Season" (May to October) when the landscapes are lush and vibrant.',
+      topAttractions: [
+        "Angkor Wat Main Temple",
+        "Bayon (The Temple of Faces)",
+        "Phare, The Cambodian Circus",
+        "Banteay Srei (Pink Sandstone)",
+      ],
+      budgetPerDayUsd: 85,
+      budgetPerDayKhr: "~ 345,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$45.00" },
+        { label: "Dining & Street Food", amount: "$20.00" },
+        { label: "Local Transport", amount: "$10.00" },
+        { label: "Activities", amount: "$10.00" },
+      ],
+    },
+  },
+  {
+    id: "wat-ek-phnom",
+    location: "BATTAMBANG",
+    locationTag: "History",
+    title: "Wat Ek Phnom",
+    description: "An atmospheric 11th-century Angkorian temple featuring…",
+    image: "/wat-ek-phnom.jpeg",
+    category: "culture",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Ancient Temple",
+      tagline:
+        "An atmospheric 11th-century Angkorian temple standing beside a towering modern reclining Buddha.",
+      about: [
+        "Wat Ek Phnom is a partially ruined 11th-century Angkorian temple set on the outskirts of Battambang, notable for its finely carved lintels and quiet, rarely-crowded atmosphere compared to Siem Reap's major sites.",
+        "Right beside the ancient ruins stands a huge modern reclining Buddha statue and an active pagoda, creating a striking juxtaposition between centuries-old stonework and contemporary Khmer Buddhist practice.",
+      ],
+      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      bestSeason:
+        "Best visited in the Dry Season (November to February) for comfortable temple exploring in the open sun.",
+      topAttractions: [
+        "Wat Ek Phnom ruins",
+        "Reclining Buddha statue",
+        "Carved sandstone lintels",
+        "Boat ride along Sangkae River",
+      ],
+      budgetPerDayUsd: 30,
+      budgetPerDayKhr: "~ 123,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$12.00" },
+        { label: "Dining & Street Food", amount: "$8.00" },
+        { label: "Local Transport", amount: "$6.00" },
+        { label: "Activities", amount: "$4.00" },
+      ],
+    },
+  },
+  {
+    id: "phnom-chisor",
+    location: "KAMPOT",
+    locationTag: "Culture",
+    title: "Phnom Chisor",
+    description: "A magnificent Angkorian hilltop temple offering…",
+    image: "/phnom-chisor.jpeg",
+    category: "culture",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Hilltop Temple",
+      tagline:
+        "A magnificent Angkorian hilltop temple offering sweeping views across the Cambodian countryside.",
+      about: [
+        "Phnom Chisor is a 10th-century brick and laterite temple perched atop a lone hill rising from the flat surrounding plains. The climb of several hundred steps rewards visitors with panoramic views over rice paddies stretching to the horizon.",
+        "Far less visited than the temples of Angkor, Phnom Chisor retains a peaceful, contemplative atmosphere, with an active modern pagoda sharing the hilltop alongside the ancient ruins.",
+      ],
+      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      bestSeason:
+        "The Dry Season (November to February) offers the clearest countryside views from the summit and safer footing on the stairs.",
+      topAttractions: [
+        "Phnom Chisor summit temple",
+        "Countryside viewpoint",
+        "Sen Nokor Buddhist site",
+        "Local hilltop pagoda",
+      ],
+      budgetPerDayUsd: 25,
+      budgetPerDayKhr: "~ 102,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$10.00" },
+        { label: "Dining & Street Food", amount: "$7.00" },
+        { label: "Local Transport", amount: "$5.00" },
+        { label: "Activities", amount: "$3.00" },
+      ],
+    },
+  },
+  {
+    id: "national-museum",
+    location: "PHNOM PENH",
+    locationTag: "History",
+    title: "National Museum",
+    description: "The home of Cambodia's cultural treasures, housed in",
+    image: "/national-museum.jpg",
+    category: "culture",
+    badgeStyle: "light",
+    detail: {
+      heroTag: "Museum",
+      tagline:
+        "The home of Cambodia's cultural treasures, housed in a striking terracotta-red traditional building.",
+      about: [
+        "The National Museum of Cambodia holds the world's largest collection of Khmer art, spanning from prehistoric artifacts to sculptures from the Angkor era. The building itself, designed in traditional Khmer style with a distinctive terracotta facade, is a landmark of Phnom Penh.",
+        "Highlights include an extensive collection of sandstone and bronze statues rescued from temples across the country, offering essential context for understanding the artistry behind sites like Angkor Wat.",
+      ],
+      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      bestSeason:
+        "Open year-round as an indoor museum; the Dry Season (November to February) pairs well with combining it with other outdoor Phnom Penh sights.",
+      topAttractions: [
+        "Angkorian sculpture galleries",
+        "Central courtyard garden",
+        "Bronze Buddha collection",
+        "Museum gift shop",
+      ],
+      budgetPerDayUsd: 55,
+      budgetPerDayKhr: "~ 225,000 KHR",
+      budgetBreakdown: [
+        { label: "Accommodation", amount: "$28.00" },
+        { label: "Dining & Street Food", amount: "$15.00" },
+        { label: "Local Transport", amount: "$7.00" },
+        { label: "Activities", amount: "$5.00" },
+      ],
+    },
+  },
+];
+
+export function getDestinationById(id: string): Destination | undefined {
+  return destinations.find((destination) => destination.id === id);
+}
