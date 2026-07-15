@@ -35,22 +35,6 @@ body {
   }
 
   to {
-    transform: translateX(-50%);
-  }
-}
-
-.animate-scroll-left {
-  animation: scrollLeft 20s linear infinite;
-}
-
-.animate-scroll-left:hover {
-  animation-play-state: paused;
-}@keyframes scrollLeft {
-  from {
-    transform: translateX(0);
-  }
-
-  to {
     transform: translateX(calc(-288px * 4 - 24px * 4));
   }
 }

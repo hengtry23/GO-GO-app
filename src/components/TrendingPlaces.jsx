@@ -5,7 +5,7 @@ import Image from "next/image";
 import { destinations } from "../lib/destinations";
 
 const trendingIds = [
-  "angkor-wat",
+  "wat-ek-phnom",
   "long-beach",
   "bokor-national-park",
   "kampot-river",
