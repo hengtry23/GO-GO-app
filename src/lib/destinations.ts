@@ -622,6 +622,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
   },
   {
     id: "national-museum",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1994631.0431867368!2d103.07472498845976!3d12.46544760872874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109514824227a9d%3A0xb8be437d2b4aa725!2sNational%20Museum%20of%20Cambodia!5e0!3m2!1sen!2skh!4v1784123381792!5m2!1sen!2skh",
     location: "PHNOM PENH",
     locationTag: "History",
     title: "National Museum",
