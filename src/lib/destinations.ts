@@ -430,7 +430,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
     title: "Bokor National Park",
     description: "Cool mountain air, panoramic coastal views, and mysterious",
     map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125486.38633367103!2d103.88239334335937!3d10.622139599999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31085b030562e995%3A0xc6bfec8ef7ef76f8!2sBokor%20Hill%20Station!5e0!3m2!1sen!2skh!4v1783827044057!5m2!1sen!2skh",
-    image: "/images.jpg",
+    image: "/bokor-national-park.jpg",
     category: "nature",
     badgeStyle: "light",
     detail: {
