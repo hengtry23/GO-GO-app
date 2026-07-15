@@ -51,6 +51,7 @@ export const destinations: Destination[] = [
     locationTag: "City",
     title: "The Royal Palace",
     description: "Explore the shimmering golden spires and the…",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.8322268523125!2d104.9286771735642!3d11.563882244178663!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109513dc76a6be3%3A0xf8f1809319cea6df!2sRoyal%20Palace%20of%20Cambodia!5e0!3m2!1sen!2skh!4v1784120525825!5m2!1sen!2skh" ,
     image: "/royal-palace.webp",
     category: "city",
     badge: "TRENDING",
@@ -84,6 +85,7 @@ export const destinations: Destination[] = [
   },
   {
     id: "pub-street",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3881.927078770259!2d103.8521601735964!3d13.354810306363898!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110176565345cf5%3A0x8b34e613032754ea!2sStreet%2008%2C%20Krong%20Siem%20Reap!5e0!3m2!1sen!2skh!4v1784120692049!5m2!1sen!2skh" ,
     location: "SIEM REAP",
     locationTag: "City",
     title: "Pub Street",
@@ -126,6 +128,7 @@ export const destinations: Destination[] = [
   {
     id: "bamboo-train",
     location: "BATTAMBANG",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.4747948409645!2d103.21478447359081!3d13.069067712736837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3105498c558af879%3A0x294ea645bc43afa1!2sBamboo%20Train%20Battambang!5e0!3m2!1sen!2skh!4v1784120807557!5m2!1sen!2skh" ,
     locationTag: "City",
     title: "Bamboo Train",
     description: "A unique and thrilling heritage rail experience through the…",
@@ -161,6 +164,7 @@ export const destinations: Destination[] = [
   },
   {
     id: "kampot-river",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1003338.4072074759!2d103.66302859140794!3d10.789036489577587!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310905ad816f8233%3A0xfcf397aabf9d3301!2sKampot%20Province!5e0!3m2!1sen!2skh!4v1784120948419!5m2!1sen!2skh" ,
     location: "KAMPOT",
     locationTag: "City",
     title: "Kampot River",
@@ -197,6 +201,7 @@ export const destinations: Destination[] = [
   },
   {
     id: "long-beach",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125447.76839529732!2d103.16590672979358!3d10.71574965432753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3107c1eb6f5622a1%3A0x836af75a469a1d58!2sKoh%20Rong!5e0!3m2!1sen!2skh!4v1784121091821!5m2!1sen!2skh" ,
     location: "KOH RONG",
     locationTag: "Island",
     title: "Long Beach",
@@ -234,6 +239,7 @@ export const destinations: Destination[] = [
   },
   {
     id: "saracen-bay",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62751.054607463506!2d103.26787803249712!3d10.583792849052898!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3107eede3706b249%3A0xf4bc7be5df0f6e74!2sKoh%20Rong%20Sanloem!5e0!3m2!1sen!2skh!4v1784121598937!5m2!1sen!2skh" ,
     location: "SANLOEM",
     locationTag: "Island",
     title: "Saracen Bay",
@@ -270,6 +276,7 @@ export const destinations: Destination[] = [
   },
   {
     id: "kep-beach",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3923.2769065919456!2d104.29135412354749!3d10.478823514615623!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109cd5132319143%3A0x1d51ede4f6efea9!2sKep%20Beach!5e0!3m2!1sen!2skh!4v1784121688931!5m2!1sen!2skh" ,
     location: "KEP",
     locationTag: "Beach",
     title: "Kep Beach",
@@ -307,6 +314,7 @@ export const destinations: Destination[] = [
   {
     id: "otres-beach",
     location: "SIHANOUKVILLE",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31376.905557185295!2d103.53079986340663!3d10.570314520070623!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310809ddbbbdc483%3A0xd82e2ec4eacbd102!2sOtres%20Beach!5e0!3m2!1sen!2skh!4v1784121955950!5m2!1sen!2skh",
     locationTag: "Beach",
     title: "Otres Beach",
     description: "A chilled-out stretch of sand with boutique bars, organic…",
@@ -614,6 +622,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
   },
   {
     id: "national-museum",
+    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1994631.0431867368!2d103.07472498845976!3d12.46544760872874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109514824227a9d%3A0xb8be437d2b4aa725!2sNational%20Museum%20of%20Cambodia!5e0!3m2!1sen!2skh!4v1784123381792!5m2!1sen!2skh",
     location: "PHNOM PENH",
     locationTag: "History",
     title: "National Museum",
