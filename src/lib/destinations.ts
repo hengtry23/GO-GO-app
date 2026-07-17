@@ -11,7 +11,7 @@ export type Destination = {
   locationTag: string;
   title: string;
   description: string;
-  map?: string,
+  map?: string;
   image: string;
   category: Category;
   badge?: string;
@@ -63,7 +63,7 @@ export const destinations: Destination[] = [
         "The Royal Palace has served as the residence of the King of Cambodia since it was built in the 1860s. The complex is a striking showcase of classical Khmer architecture, with soaring golden roofs and intricately decorated pavilions set among manicured gardens.",
         "Within its walls sits the Silver Pagoda, home to a collection of priceless Buddhist artifacts, including a life-sized gold Buddha encrusted with nearly 10,000 diamonds. Visitors can explore the Throne Hall, royal treasury, and the palace grounds, which remain an active site for royal ceremonies today.",
       ],
-      gallery: ["/palace1.jpeg", "/palace2.jpg", "/palace3.jpeg",],
+      gallery: ["/palace1.jpeg", "/palace2.jpg", "/palace3.jpeg"],
       bestSeason:
         "The ideal time to visit is during the Dry Season (November to February), when cool mornings make it comfortable to explore the open-air courtyards. Arrive early to avoid the midday heat and tour groups.",
       topAttractions: [
@@ -99,12 +99,7 @@ export const destinations: Destination[] = [
         "Pub Street is the beating heart of Siem Reap's nightlife, a pedestrian strip packed with bars, live music venues, and open-air restaurants. By day it's a relaxed spot for a coffee or foot massage; by night it transforms into a neon-lit party street.",
         "Just steps away, the Old Market and surrounding night markets offer local handicrafts, silk scarves, and Khmer street food, from fried spiders to fresh fruit shakes, making the area a one-stop introduction to Siem Reap's modern culture.",
       ],
-      gallery: [
-        "/street1.jpg",
-        "/street2.jpeg",
-        "/street3.jpeg",
-        
-      ],
+      gallery: ["/street1.jpg", "/street2.jpeg", "/street3.jpeg"],
       bestSeason:
         "Pub Street is lively year-round since most activity happens indoors or under cover. The Dry Season (November to February) offers the most pleasant evening temperatures for walking the strip.",
       topAttractions: [
@@ -285,7 +280,7 @@ export const destinations: Destination[] = [
         "Kep is a small, relaxed coastal town best known for its crab market, where vendors serve Kampot-pepper crab caught fresh from the bay just meters away. The town's pebbly beach and quiet promenade make it a favorite for a slower pace of travel.",
         "Scattered throughout Kep are the ruins of abandoned French and Khmer Rouge-era villas, slowly being reclaimed by jungle, offering an atmospheric contrast to the town's laid-back seafood culture.",
       ],
-      gallery: ["/kep1.jpeg", "/kep2.jpeg", "/kep3.jpeg",],
+      gallery: ["/kep1.jpeg", "/kep2.jpeg", "/kep3.jpeg"],
       bestSeason:
         "The Dry Season (November to February) is best for calm seas and comfortable seaside walks along the promenade.",
       topAttractions: [
@@ -321,7 +316,7 @@ export const destinations: Destination[] = [
         "Otres Beach is the mellow, boho counterpart to Sihanoukville's busier strips, favored by long-term travelers and digital nomads. Wooden beach bars, hammocks, and organic cafes line the shore rather than high-rise development.",
         "The beach splits into two areas, Otres 1 and Otres 2, each with its own laid-back character, from live-music bars to quiet yoga retreats, all within walking distance of soft sand and calm water.",
       ],
-      gallery: ["/teas1.jpg", "/teas2.webp", "/teas3.webp", ],
+      gallery: ["/teas1.jpg", "/teas2.webp", "/teas3.webp"],
       bestSeason:
         "The Dry Season (November to April) offers the best beach weather, though Otres stays pleasant most of the year.",
       topAttractions: [
@@ -346,7 +341,7 @@ export const destinations: Destination[] = [
     locationTag: "Adventure",
     title: "Bou Sra Waterfall",
     description: "Cambodia's most famous double-drop waterfall,…",
-map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2d107.41635669837397!3d12.566825218128264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31725dbd6bdc8991%3A0x568a7d3584200743!2sBousra%20Waterfall!5e0!3m2!1sen!2skh!4v1783826413880!5m2!1sen!2skh",
+    map: " https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2d107.41635669837397!3d12.566825218128264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31725dbd6bdc8991%3A0x568a7d3584200743!2sBousra%20Waterfall!5e0!3m2!1sen!2skh!4v1783826413880!5m2!1sen!2skh",
     image: "/Bousra.jpg",
     category: "nature",
     badge: "SEASONAL",
@@ -359,7 +354,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
         "Bou Sra Waterfall is Cambodia's tallest and most spectacular waterfall, falling in two dramatic tiers through dense highland jungle. The thunderous lower tier is easily accessible, while a short jungle trail leads to the equally impressive upper tier.",
         "The surrounding Bou Sra area is home to the indigenous Bunong people, and visitors can combine a waterfall visit with a traditional ox-cart ride or a stop at a nearby coffee plantation.",
       ],
-      gallery: ["/Bousra.jpg", "/Bousra.jpg", "/Bousra.jpg",],
+      gallery: ["/Bousra.jpg", "/Bousra.jpg", "/Bousra.jpg"],
       bestSeason:
         "Visit during or just after the Wet Season (June to October) when water flow is at its most powerful. The Dry Season offers easier trails but a much thinner cascade.",
       topAttractions: [
@@ -384,7 +379,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
     locationTag: "Nature",
     title: "Cardamom Mts",
     description: "One of Southeast Asia's last great wildernesses, perfect…",
-    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125068.69922771573!2d102.94935586583262!3d11.595030153292727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310670106f53dec9%3A0x90de152aa14531b1!2sKhemarak%20Phoumin!5e0!3m2!1sen!2skh!4v1783826826382!5m2!1sen!2skh",
+    map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125068.69922771573!2d102.94935586583262!3d11.595030153292727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310670106f53dec9%3A0x90de152aa14531b1!2sKhemarak%20Phoumin!5e0!3m2!1sen!2skh!4v1783826826382!5m2!1sen!2skh",
     image: "/forest.jpg",
     category: "nature",
     badgeStyle: "light",
@@ -421,7 +416,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
     locationTag: "Nature",
     title: "Bokor National Park",
     description: "Cool mountain air, panoramic coastal views, and mysterious",
-    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125486.38633367103!2d103.88239334335937!3d10.622139599999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31085b030562e995%3A0xc6bfec8ef7ef76f8!2sBokor%20Hill%20Station!5e0!3m2!1sen!2skh!4v1783827044057!5m2!1sen!2skh",
+    map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125486.38633367103!2d103.88239334335937!3d10.622139599999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31085b030562e995%3A0xc6bfec8ef7ef76f8!2sBokor%20Hill%20Station!5e0!3m2!1sen!2skh!4v1783827044057!5m2!1sen!2skh",
     image: "/images.jpg",
     category: "nature",
     badgeStyle: "light",
@@ -458,7 +453,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
     locationTag: "Adventure",
     title: "Elephant Valley",
     description: "An ethical sanctuary where you can observe rescued…",
-    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3895.9699939585435!2d107.17562497360035!3d12.451719226066036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3172f0cfac1c8777%3A0x697a241e12a34b21!2sELIE%20%26%20The%20Elephant%20Valley%20Project!5e0!3m2!1sen!2skh!4v1783827199660!5m2!1sen!2skh",
+    map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3895.9699939585435!2d107.17562497360035!3d12.451719226066036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3172f0cfac1c8777%3A0x697a241e12a34b21!2sELIE%20%26%20The%20Elephant%20Valley%20Project!5e0!3m2!1sen!2skh!4v1783827199660!5m2!1sen!2skh",
     image: "/elephant.jpg",
     category: "nature",
     badgeStyle: "light",
@@ -500,7 +495,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
     locationTag: "Heritage",
     title: "Angkor Wat",
     description: "The world's largest religious monument and a breathtaking",
-    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977234!2d103.86441077361833!3d13.412474505062214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1783827297119!5m2!1sen!2skh",
+    map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977234!2d103.86441077361833!3d13.412474505062214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1783827297119!5m2!1sen!2skh",
     image: "/angkorwat.jpg",
     category: "culture",
     badge: "MUST VISIT",
@@ -543,8 +538,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
     locationTag: "History",
     title: "Wat Ek Phnom",
     description: "An atmospheric 11th-century Angkorian temple featuring…",
-    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3884.9948122969054!2d103.18542967361348!3d13.162726910662139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31054a8fab96cad1%3A0x7ebd23a06dfe5208!2sEk%20Phnom%20Pagoda!5e0!3m2!1sen!2skh!4v1783827462076!5m2!1sen!2skh" ,
-    image: "/images.jpg",
+    map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3884.9948122969054!2d103.18542967361348!3d13.162726910662139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31054a8fab96cad1%3A0x7ebd23a06dfe5208!2sEk%20Phnom%20Pagoda!5e0!3m2!1sen!2skh!4v1783827462076!5m2!1sen!2skh",
     image: "/wat-ek-phnom.jpeg",
     category: "culture",
     badgeStyle: "light",
@@ -556,7 +550,13 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
         "Wat Ek Phnom is a partially ruined 11th-century Angkorian temple set on the outskirts of Battambang, notable for its finely carved lintels and quiet, rarely-crowded atmosphere compared to Siem Reap's major sites.",
         "Right beside the ancient ruins stands a huge modern reclining Buddha statue and an active pagoda, creating a striking juxtaposition between centuries-old stonework and contemporary Khmer Buddhist practice.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: [
+        "/pagoda2.png",
+        "/sompov.png",
+        "/river.png",
+        "/ekphnom.png",
+        "/psa.png",
+      ],
       bestSeason:
         "Best visited in the Dry Season (November to February) for comfortable temple exploring in the open sun.",
       topAttractions: [
@@ -581,7 +581,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
     locationTag: "Culture",
     title: "Phnom Chisor",
     description: "A magnificent Angkorian hilltop temple offering…",
-    map:"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7828.112966447043!2d104.81843233562198!3d11.183453881119892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31096f982cc2a05f%3A0x832a4136ab4de7c!2sChisor%20Mountain%20Temple!5e0!3m2!1sen!2skh!4v1783827542995!5m2!1sen!2skh", 
+    map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7828.112966447043!2d104.81843233562198!3d11.183453881119892!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31096f982cc2a05f%3A0x832a4136ab4de7c!2sChisor%20Mountain%20Temple!5e0!3m2!1sen!2skh!4v1783827542995!5m2!1sen!2skh",
     image: "/phnom-chisor.jpeg",
     category: "culture",
     badgeStyle: "light",
@@ -593,7 +593,13 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
         "Phnom Chisor is a 10th-century brick and laterite temple perched atop a lone hill rising from the flat surrounding plains. The climb of several hundred steps rewards visitors with panoramic views over rice paddies stretching to the horizon.",
         "Far less visited than the temples of Angkor, Phnom Chisor retains a peaceful, contemplative atmosphere, with an active modern pagoda sharing the hilltop alongside the ancient ruins.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: [
+        "/gisor1.png",
+        "/bati.png",
+        "/tamao.png",
+        "/phnomda.png",
+        "/tamok.png",
+      ],
       bestSeason:
         "The Dry Season (November to February) offers the clearest countryside views from the summit and safer footing on the stairs.",
       topAttractions: [
@@ -629,7 +635,7 @@ map:" https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2062.8985019388556!2
         "The National Museum of Cambodia holds the world's largest collection of Khmer art, spanning from prehistoric artifacts to sculptures from the Angkor era. The building itself, designed in traditional Khmer style with a distinctive terracotta facade, is a landmark of Phnom Penh.",
         "Highlights include an extensive collection of sandstone and bronze statues rescued from temples across the country, offering essential context for understanding the artistry behind sites like Angkor Wat.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: ["/museum.png", "/museum1.png", "/museum2.png"],
       bestSeason:
         "Open year-round as an indoor museum; the Dry Season (November to February) pairs well with combining it with other outdoor Phnom Penh sights.",
       topAttractions: [

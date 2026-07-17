@@ -22,6 +22,7 @@ function DestinationCard({ destination }: { destination: Destination }) {
           alt={destination.title}
           fill
           className="object-cover"
+          unoptimized
         />
         {destination.badge && (
           <div
