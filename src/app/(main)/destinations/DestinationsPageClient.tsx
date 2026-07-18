@@ -15,15 +15,14 @@ import SaveTripButton from "../../../components/SaveTripButton";
 
 function DestinationCard({ destination }: { destination: Destination }) {
   return (
-    <div className="self-stretch bg-white dark:bg-zinc-900 rounded-xl shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] outline -outline-offset-1 outline-stone-300 dark:outline-zinc-700 flex flex-col justify-start items-start overflow-hidden">
+    <div className="group self-stretch bg-white dark:bg-zinc-900 rounded-xl shadow-[0px_1px_2px_0px_rgba(0,0,0,0.05)] outline -outline-offset-1 outline-stone-300 dark:outline-zinc-700 flex flex-col justify-start items-start overflow-hidden transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl hover:shadow-emerald-900/20">
       <div className="self-stretch relative flex flex-col justify-center items-start overflow-hidden h-52">
         <Image
-          src={destination.image}
-          alt={destination.title}
-          fill
-          className="object-cover"
-          unoptimized
-        />
+  src={destination.image}
+  alt={destination.title}
+  fill
+  className="object-cover transition-transform duration-700 group-hover:scale-110"
+/>
         {destination.badge && (
           <div
             className={`px-3 py-1 left-3 top-3 absolute rounded-full flex flex-col justify-start items-start ${
@@ -51,7 +50,7 @@ function DestinationCard({ destination }: { destination: Destination }) {
           className="size-8 right-3 top-3 absolute bg-white/30 rounded-full backdrop-blur-[6px] flex justify-center items-center hover:bg-white/50 transition-colors [&_svg]:size-4 [&_svg]:text-white"
         />
       </div>
-      <div className="self-stretch p-5 flex flex-col justify-start items-start gap-3">
+      <div className="self-stretch p-5 flex flex-col justify-start items-start gap-3 transition-all duration-500 group-hover:-translate-y-2">
         <div className="self-stretch flex justify-between items-center">
           <div className="text-amber-800 dark:text-amber-400 text-xs font-semibold uppercase leading-4 tracking-wide">
             {destination.location}
