@@ -362,7 +362,7 @@ export const destinations: Destination[] = [
         "Bou Sra Waterfall is Cambodia's tallest and most spectacular waterfall, falling in two dramatic tiers through dense highland jungle. The thunderous lower tier is easily accessible, while a short jungle trail leads to the equally impressive upper tier.",
         "The surrounding Bou Sra area is home to the indigenous Bunong people, and visitors can combine a waterfall visit with a traditional ox-cart ride or a stop at a nearby coffee plantation.",
       ],
-      gallery: ["/Bousra.jpg", "/Bousra.jpg", "/Bousra.jpg"],
+      gallery: ["/busra1.png", "/busra2.png", "/people.png"],
       bestSeason:
         "Visit during or just after the Wet Season (June to October) when water flow is at its most powerful. The Dry Season offers easier trails but a much thinner cascade.",
       topAttractions: [
@@ -399,7 +399,7 @@ export const destinations: Destination[] = [
         "The Cardamom Mountains form one of the largest remaining rainforest wildernesses in mainland Southeast Asia, sheltering species like the Asian elephant, clouded leopard, and pileated gibbon. Community-based ecotourism projects offer trekking and river tours deep into the range.",
         "Multi-day treks pass through remote villages, cross rivers by traditional boat, and camp under thick jungle canopy, making the Cardamoms one of Cambodia's premier destinations for serious adventure travel.",
       ],
-      gallery: ["/forest.jpg", "/forest.jpg", "/forest.jpg", "/forest.jpg"],
+      gallery: ["/waterfall1.png", "/tatai.png", "/kirirom.png", "/gipart.png" ,"/ah.png"],
       bestSeason:
         "The Dry Season (November to April) offers safer river crossings and more accessible trekking trails.",
       topAttractions: [
@@ -439,7 +439,7 @@ export const destinations: Destination[] = [
         "Bokor National Park sits atop a plateau overlooking the Gulf of Thailand, offering a noticeably cooler climate than the coast below. At its summit lies Bokor Hill Station, a French colonial resort abandoned in the 1970s, its crumbling casino and church now wrapped in fog and jungle.",
         "The park is also home to waterfalls, hiking trails, and populations of native wildlife, making it a popular day trip from Kampot for both history and nature.",
       ],
-      gallery: ["/images.jpg", "/images.jpg", "/images.jpg", "/images.jpg"],
+      gallery: ["/grandma.jpg", "/church.jpg", "/inclouding.jpg", "/pagoda.jpg","/pepperfarm.jpg"],
       bestSeason:
         "Visit during the Dry Season (November to February) for the clearest views; the summit is often shrouded in mist during the Wet Season.",
       topAttractions: [
@@ -477,10 +477,9 @@ export const destinations: Destination[] = [
         "The sanctuary also supports the local Bunong community through employment and forest conservation, making a visit here both a wildlife experience and a way to support sustainable tourism in the region.",
       ],
       gallery: [
-        "/elephant.jpg",
-        "/elephant.jpg",
-        "/elephant.jpg",
-        "/elephant.jpg",
+        "/elephant3.png",
+        "/elephant1.png",
+        "/elephant2.png"
       ],
       bestSeason:
         "The Dry Season (November to February) offers the coolest, most comfortable trekking conditions to observe the elephants.",
