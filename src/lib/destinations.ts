@@ -521,8 +521,9 @@ export const destinations: Destination[] = [
       gallery: [
         "/angkorwat.jpg",
         "/bayon.jpg",
-        "/tonle-sap.jpg",
-        "/pub_street.jpg",
+        "/taprom1.jpg",
+        "/taprom.png",
+        "/taprom2.png",
       ],
       bestSeason:
         'The ideal time to visit is during the Dry Season (November to February). The weather is cool and pleasant, perfect for long days exploring temples. For fewer crowds, consider the "Green Season" (May to October) when the landscapes are lush and vibrant.',
