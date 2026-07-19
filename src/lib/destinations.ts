@@ -506,7 +506,7 @@ export const destinations: Destination[] = [
     title: "Angkor Wat",
     description: "The world's largest religious monument and a breathtaking",
     map: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3880.9976164977234!2d103.86441077361833!3d13.412474505062214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110168aea9a272d%3A0x3eaba81157b0418d!2sAngkor%20Wat!5e0!3m2!1sen!2skh!4v1783827297119!5m2!1sen!2skh",
-    image: "/angkorwat.jpg",
+    image: "/angkor1.png",
     category: "culture",
     badge: "MUST VISIT",
     badgeStyle: "light",

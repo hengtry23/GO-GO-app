@@ -154,7 +154,7 @@ export default async function DestinationDetailPage({
           </div>
         </div>
 
-        <aside className="w-full lg:w-96 mt-16 lg:mt-0 flex flex-col justify-start items-start gap-6">
+        <aside className="sticky top-20 w-full lg:w-96 mt-16 lg:mt-0 flex flex-col justify-start items-start gap-6">
           <div className="self-stretch p-8 bg-white/70 dark:bg-zinc-900/70 rounded-4xl outline -outline-offset-1 outline-white/30 backdrop-blur-sm shadow-md flex flex-col justify-start items-start gap-6">
             <h3 className="self-stretch text-emerald-900 dark:text-emerald-400 text-2xl font-semibold leading-8">
               Estimated Budget
