@@ -3,7 +3,7 @@ import LoginForm from "./LoginForm";
 
 export default function RightSection() {
   return (
-    <section className="flex flex-1 items-center justify-center bg-white dark:bg-zinc-900 px-8">
+    <section className="flex flex-1 items-center justify-center bg-white px-8">
 
       <div className="w-full max-w-md">
 
